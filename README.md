@@ -84,10 +84,10 @@ Raw Data (2,030) -> Cleaning (2,000) -> EDA with Pandas -> Power BI Dashboard (4
 
 ## Screenshots
 
-![Overview](images/page1-overview.png)
-![Risk Analysis](images/page2-risk-analysis.png)
-![Customer Segmentation](images/page3-customer-segmentation.png)
-![Revenue Protection](images/page4-revenue-protection.png)
+![Overview](images/Page1-overview.jpeg)
+![Risk Analysis](images/Page2-risk-analysis.jpeg)
+![Segmentation](images/page3-customer-segmentation.jpeg)
+![Revenue Protection](images/page-4-revenue-protection.jpeg)
 
 ---
 
@@ -168,3 +168,5 @@ Subscription-Cancellation-Risk-Analysis/
 ## Presentation
 
 The full project presentation is in the `presentation/` folder.
+
+
