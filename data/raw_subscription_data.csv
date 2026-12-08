@@ -1,0 +1,2031 @@
+Customer_ID,Subscription_Plan,Monthly_Fee,Tenure_Months,Usage_Hours,Login_Frequency,Support_Tickets,Payment_Method,Auto_Renewal,Customer_Satisfaction,Cancellation_Status
+CUST00001,Basic,149,28,42.1,12,2,UPI,No,8.0,Yes
+CUST00002,Premium,499,7,24.2,5,0,Credit Card,Yes,4.0,Yes
+CUST00003,Standard,299,35,64.7,17,3,UPI,Yes,10.0,No
+CUST00004,Standard,299,55,57.2,11,6,Credit Card,YES,7.0,No
+CUST00005,Basic,149,28,58.1,15,1,Credit Card,Yes,,No
+CUST00006,Basic,149,14,3.9,22,2,Debit Card,Yes,5.0,Yes
+CUST00007,Basic,149,56,75.1,3,3,Net Banking,No,7.0,No
+CUST00008,Premium,499,10,29.9,17,2,Credit Card,Yes,10.0,Yes
+CUST00009,Standard,299,16,54.0,20,4,Credit Card,Yes,7.0,Yes
+CUST00010,Standard,299,16,85.4,21,1,Credit Card,Yes,10.0,No
+CUST00011,Basic,149,54,78.8,5,2,Debit Card,Yes,8.0,No
+CUST00012,Premium,499,31,22.4,18,3,UPI, yes,4.0,Yes
+CUST00013,Premium,499,42,14.0,23,3,Credit Card,No,9.0,No
+CUST00014,Basic,149,25,65.7,17,3,Net Banking,Yes,5.0,No
+CUST00015,Basic,149,13,42.6,14,4,UPI,Yes,5.0,Yes
+CUST00016,Basic,149,6,31.0,23,2,UPI,No,7.0,No
+CUST00017,Basic,149,44,51.2,10,3,Debit Card,Yes,6.0,No
+CUST00018,Standard,299,9,37.1,4,2,Debit Card,Yes,8.0,No
+CUST00019,Basic,149,45,52.6,14,4,Debit Card,Yes,8.0,No
+CUST00020,Basic,149,36,41.2,19,0,UPI,Yes,6.0,No
+CUST00021,Standard,299,56,53.0,22,2,Credit Card,Yes,10.0,Yes
+CUST00022,Basic,149,43,23.9,19,1,UPI,No,6.0,No
+CUST00023,Basic,149,20,65.6,21,3,Debit Card,No,4.0,No
+CUST00024,Basic,149,18,52.6,22,1,Credit Card,No,7.0,No
+CUST00025,Standard,299,58,51.6,13,2,Debit Card,Yes,6.0,No
+CUST00026,Standard,299,43,19.9,14,1,Credit Card,No,7.0,No
+CUST00027,Basic,149,57,70.6,24,5,Wallet,Yes,8.0,No
+CUST00028,Standard,299,21,39.8,7,2,Credit Card,YES,6.0,No
+CUST00029,Standard,299,4,53.1,18,9,Net Banking,Yes,10.0,No
+CUST00030,Basic,149,50,34.2,10,1,UPI,Yes,7.0,No
+CUST00031,Standard,299,33,44.7,23,5,Net Banking,No,6.0,No
+CUST00032,Basic,149,27,45.3,15,2,Debit Card, yes,8.0,No
+CUST00033,Basic,149,7,1.0,15,4,Wallet,No,6.0,Yes
+CUST00034,Premium,499,6,50.5,27,2,Credit Card,No,7.0,No
+CUST00035,Premium,499,15,75.4,7,1,UPI,No,4.0,No
+CUST00036,Premium,499,18,49.7,17,2,Credit Card,Yes,5.0,Yes
+CUST00037,Basic,149,32,22.8,14,0,Debit Card,Yes,9.0,No
+CUST00038,Basic,149,56,51.7,19,0,UPI,No,4.0,No
+CUST00039,Standard,299,11,59.1,29,3,UPI,Yes,6.0,Yes
+CUST00040,Basic,149,20,49.2,11,3,Debit Card,No,7.0,No
+CUST00041,Basic,149,24,38.7,7,4,Credit Card,Yes,9.0,Yes
+CUST00042,Standard,299,15,35.6,9,2,UPI,Yes,6.0,No
+CUST00043,Basic,149,48,35.6,13,1,Debit Card,Yes,8.0,No
+CUST00044,Premium,499,7,52.6,15,1,Credit Card,No,6.0,No
+CUST00045,Basic,149,21,14.7,16,3,Wallet,Yes,2.0,Yes
+CUST00046,Standard,299,42,33.3,28,3,Wallet,Yes,7.0,No
+CUST00047,Basic,149,26,68.7,26,1,Net Banking,Yes,6.0,No
+CUST00048,Standard,299,44,69.4,24,2,Net Banking,Yes,7.0,No
+CUST00049,Standard,299,56,13.4,30,3,Credit Card,Yes,5.0,No
+CUST00050,Basic,149,14,19.6,21,2,Wallet,Yes,5.0,No
+CUST00051,Premium,499,57,35.1,23,1,Debit Card,Yes,9.0,No
+CUST00052,Standard,299,37,56.1,21,3,Credit Card,Yes,6.0,Yes
+CUST00053,Premium,499,58,7.1,19,6,Net Banking,Yes,3.0,No
+CUST00054,Premium,499,21,39.0,18,5,Credit Card,Yes,7.0,No
+CUST00055,Standard,299,18,31.5,12,0,UPI,Yes,8.0,No
+CUST00056,Premium,499,5,63.9,6,2,Credit Card,Yes,8.0,No
+CUST00057,Basic,149,3,,14,1,Debit Card,Yes,5.0,Yes
+CUST00058,Basic,149,23,41.7,19,10,UPI, yes,7.0,Yes
+CUST00059,Basic,149,26,32.9,16,0,Debit Card,YES,8.0,No
+CUST00060,Basic,149,37,66.5,8,1,Credit Card,Yes,8.0,No
+CUST00061,Basic,149,24,50.8,14,1,Debit Card,Yes,8.0,No
+CUST00062,Basic,149,49,29.5,13,3,Debit Card,YES,8.0,No
+CUST00063,Premium,499,19,55.4,15,4,Debit Card,Yes,5.0,Yes
+CUST00064,Basic,149,51,33.0,18,1,Wallet,No,2.0,Yes
+CUST00065,Basic,149,25,58.0,20,1,Debit Card,Yes,9.0,No
+CUST00066,Standard,299,21,35.7,11,2,Net Banking,YES,5.0,Yes
+CUST00067,Basic,149,12,59.0,22,3,Credit Card,Yes,6.0,Yes
+CUST00068,Premium,499,57,47.8,23,1,Debit Card,Yes,8.0,No
+CUST00069,Basic,149,41,98.7,17,0,Credit Card,Yes,7.0,No
+CUST00070,Premium,499,33,39.0,20,1,Debit Card,NO,8.0,No
+CUST00071,Standard,299,50,46.9,22,2,Credit Card,YES,10.0,No
+CUST00072,Basic,149,53,31.4,7,6,Debit Card,No,8.0,No
+CUST00073,Basic,149,4,40.0,22,5,Debit Card,Yes,5.0,Yes
+CUST00074,Premium,499,42,1.0,9,0,Credit Card,No,4.0,No
+CUST00075,Standard,299,57,48.4,10,6,UPI,No,8.0,Yes
+CUST00076,Standard,299,7,64.2,16,4,Wallet,Yes,7.0,Yes
+CUST00077,Standard,299,22,47.1,0,1,Credit Card, yes,4.0,No
+CUST00078,Basic,149,55,16.4,16,1,UPI,Yes,9.0,No
+CUST00079,Basic,149,33,25.6,22,2,UPI,No,8.0,No
+CUST00080,Basic,149,17,1.0,3,0,Debit Card,Yes,6.0,Yes
+CUST00081,Premium,499,24,57.6,23,4,Net Banking,Yes,10.0,No
+CUST00082,Standard,299,34,21.9,10,5,Wallet,YES,9.0,No
+CUST00083,Basic,149,28,39.5,16,0,Debit Card,Yes,5.0,No
+CUST00084,Basic,149,58,37.2,11,2,UPI,NO,9.0,No
+CUST00085,Basic,149,43,66.8,19,3,UPI,No,7.0,No
+CUST00086,Basic,149,41,41.5,22,5,Debit Card,YES,10.0,No
+CUST00087,Standard,299,39,54.6,20,0,Debit Card,Yes,8.0,No
+CUST00088,Standard,299,22,49.8,15,7,Wallet, yes,7.0,Yes
+CUST00089,Premium,499,49,64.5,12,2,UPI, no,7.0,No
+CUST00090,Standard,299,17,35.7,15,5,Credit Card,No,4.0,Yes
+CUST00091,Basic,149,34,73.7,20,1,Credit Card,Yes,5.0,No
+CUST00092,Standard,299,6,4.3,20,1,Wallet,Yes,7.0,No
+CUST00093,Standard,299,46,55.4,19,1,Credit Card,No,4.0,No
+CUST00094,Standard,299,6,24.4,6,2,UPI,Yes,7.0,No
+CUST00095,Standard,299,34,31.1,15,1,Credit Card,Yes,5.0,No
+CUST00096,Standard,299,1,50.2,11,2,Credit Card,Yes,6.0,Yes
+CUST00097,Standard,299,10,50.1,20,1,Credit Card,Yes,8.0,Yes
+CUST00098,Basic,149,21,50.9,10,3,Debit Card,Yes,5.0,Yes
+CUST00099,Basic,149,5,15.0,18,2,Credit Card,No,7.0,Yes
+CUST00100,Basic,149,2,66.1,13,6,UPI,Yes,7.0,Yes
+CUST00101,Basic,149,22,23.8,2,2,UPI,Yes,4.0,Yes
+CUST00102,Standard,299,48,26.2,22,6,Debit Card,Yes,8.0,No
+CUST00103,Basic,149,57,51.5,15,3,UPI,No,8.0,No
+CUST00104,Standard,299,2,34.8,24,0,Debit Card,YES,8.0,No
+CUST00105,Premium,499,10,45.5,3,0,Debit Card,Yes,10.0,No
+CUST00106,Basic,149,34,1.2,13,0,Debit Card,Yes,6.0,Yes
+CUST00107,Basic,149,16,45.1,13,5,Debit Card,No,3.0,Yes
+CUST00108,Standard,299,48,43.9,17,2,Wallet,Yes,5.0,Yes
+CUST00109,Basic,149,51,30.8,6,2,UPI,Yes,8.0,No
+CUST00110,Basic,149,39,2.7,19,2,Debit Card,Yes,6.0,No
+CUST00111,Basic,149,22,36.2,28,1,UPI,Yes,4.0,No
+CUST00112,Basic,149,12,39.3,18,5,Debit Card,No,3.0,Yes
+CUST00113,Premium,499,24,33.4,16,1,Credit Card,YES,9.0,No
+CUST00114,Premium,499,47,6.9,5,0,Debit Card,Yes,8.0,No
+CUST00115,Standard,299,40,68.7,10,7,UPI,Yes,6.0,Yes
+CUST00116,Premium,499,38,28.5,15,6,Debit Card,Yes,10.0,Yes
+CUST00117,Premium,499,60,36.0,11,1,Net Banking,Yes,10.0,No
+CUST00118,Basic,149,59,1.0,22,2,Debit Card,No,9.0,No
+CUST00119,Premium,499,10,68.7,19,1,Debit Card,Yes,8.0,No
+CUST00120,Standard,299,35,31.6,30,2,Wallet,Yes,8.0,No
+CUST00121,Premium,499,51,,8,3,Debit Card,No,8.0,No
+CUST00122,Premium,499,49,60.2,15,2,Net Banking,Yes,10.0,No
+CUST00123,Basic,149,32,27.8,5,3,Net Banking,Yes,5.0,Yes
+CUST00124,Basic,149,7,57.3,0,1,Wallet,No,,Yes
+CUST00125,Basic,149,21,2.9,20,4,Credit Card,No,6.0,Yes
+CUST00126,Basic,149,20,49.9,18,6,Debit Card,Yes,8.0,No
+CUST00127,Premium,499,26,68.3,9,3,UPI, no,10.0,No
+CUST00128,Premium,499,4,29.6,16,3,UPI,Yes,7.0,No
+CUST00129,Basic,149,46,60.1,11,1,UPI,Yes,8.0,No
+CUST00130,Standard,299,52,73.0,12,5,Credit Card,Yes,8.0,No
+CUST00131,Basic,149,22,35.4,13,0,Debit Card,No,7.0,Yes
+CUST00132,Basic,149,15,33.9,9,2,UPI,Yes,6.0,No
+CUST00133,Basic,149,56,23.8,10,2,Debit Card,Yes,7.0,No
+CUST00134,Basic,149,40,30.8,10,1,Credit Card,No,5.0,No
+CUST00135,Premium,499,21,25.3,18,3,Credit Card,Yes,5.0,No
+CUST00136,Basic,149,15,23.8,0,1,Credit Card,Yes,7.0,No
+CUST00137,Standard,299,22,61.6,13,1,UPI,Yes,6.0,No
+CUST00138,Standard,299,52,25.8,7,1,UPI,Yes,,No
+CUST00139,Basic,149,28,44.7,8,3,Credit Card,Yes,7.0,No
+CUST00140,Premium,499,14,40.7,11,2,Credit Card,Yes,9.0,No
+CUST00141,Premium,499,27,67.0,15,3,UPI,YES,4.0,No
+CUST00142,Basic,149,41,30.9,13,1,Debit Card,Yes,4.0,No
+CUST00143,Standard,299,40,46.9,8,2,Net Banking,Yes,6.0,Yes
+CUST00144,Basic,149,58,54.2,20,6,UPI,Yes,8.0,No
+CUST00145,Basic,149,28,66.8,9,1,Net Banking, yes,6.0,No
+CUST00146,Basic,149,26,30.7,10,2,UPI,Yes,6.0,Yes
+CUST00147,Standard,299,49,28.9,17,5,Debit Card,Yes,8.0,Yes
+CUST00148,Standard,299,2,20.9,17,1,UPI, no,6.0,No
+CUST00149,Basic,149,25,80.3,11,6,Credit Card,No,5.0,Yes
+CUST00150,Basic,149,56,64.9,0,2,Credit Card,Yes,8.0,No
+CUST00151,Premium,499,3,39.2,9,5,Credit Card,Yes,4.0,Yes
+CUST00152,Basic,149,8,74.8,16,4,Debit Card,Yes,6.0,Yes
+CUST00153,Basic,149,44,38.2,20,3,Credit Card,Yes,7.0,No
+CUST00154,Standard,299,33,53.0,14,3,Credit Card, no,8.0,Yes
+CUST00155,Premium,499,42,40.2,12,4,UPI,YES,8.0,No
+CUST00156,Basic,149,52,47.2,30,3,Wallet,Yes,8.0,No
+CUST00157,Standard,299,35,45.3,12,3,Credit Card,No,6.0,No
+CUST00158,Standard,299,6,32.4,19,3,UPI,Yes,8.0,No
+CUST00159,Basic,149,39,59.7,6,2,Credit Card,Yes,8.0,No
+CUST00160,Standard,299,52,52.9,7,0,Wallet,Yes,8.0,No
+CUST00161,Basic,149,23,58.5,20,2,Debit Card,Yes,5.0,No
+CUST00162,Standard,299,25,45.8,22,0,Net Banking,Yes,8.0,Yes
+CUST00163,Standard,299,59,23.7,12,2,Debit Card, no,6.0,Yes
+CUST00164,Standard,299,50,70.8,2,1,Net Banking,Yes,7.0,No
+CUST00165,Basic,149,43,35.3,14,7,Credit Card,Yes,7.0,No
+CUST00166,Premium,499,19,46.6,16,3,Debit Card,No,10.0,No
+CUST00167,Basic,149,5,51.4,16,1,Credit Card,YES,5.0,Yes
+CUST00168,Basic,149,51,46.4,11,1,Debit Card,Yes,9.0,No
+CUST00169,Basic,149,11,56.5,14,1,Net Banking,YES,9.0,No
+CUST00170,Standard,299,56,59.3,10,3,UPI,Yes,8.0,No
+CUST00171,Standard,299,12,36.0,7,7,Debit Card,YES,5.0,Yes
+CUST00172,Basic,149,10,69.3,20,6,Wallet,No,10.0,No
+CUST00173,Standard,299,8,35.2,16,0,Debit Card,Yes,6.0,No
+CUST00174,Basic,149,24,46.1,14,5,Wallet,Yes,8.0,Yes
+CUST00175,Standard,299,60,33.0,11,4,Credit Card,Yes,7.0,No
+CUST00176,Basic,149,28,27.9,14,2,Wallet,No,6.0,No
+CUST00177,Standard,299,41,58.8,16,4,Credit Card,Yes,8.0,No
+CUST00178,Basic,149,36,96.2,27,1,UPI,No,10.0,No
+CUST00179,Premium,499,37,33.5,20,2,Debit Card,Yes,7.0,No
+CUST00180,Basic,149,21,61.9,10,1,UPI,No,10.0,No
+CUST00181,Basic,149,8,34.1,10,1,UPI,No,,No
+CUST00182,Basic,149,55,39.8,9,6,Debit Card,No,7.0,Yes
+CUST00183,Premium,499,9,71.6,14,3,Wallet,Yes,4.0,No
+CUST00184,Premium,499,47,20.7,9,4,Wallet,Yes,5.0,Yes
+CUST00185,Basic,149,15,15.9,18,2,Wallet,Yes,6.0,Yes
+CUST00186,Standard,299,48,38.4,0,1,Wallet,Yes,6.0,No
+CUST00187,Premium,499,46,,19,0,UPI,No,5.0,No
+CUST00188,Standard,299,40,48.3,17,4,Wallet,Yes,5.0,No
+CUST00189,Standard,299,18,46.5,24,0,Net Banking,Yes,6.0,No
+CUST00190,Basic,149,42,40.6,21,3,Debit Card, yes,9.0,No
+CUST00191,Basic,149,60,54.2,10,2,UPI,Yes,4.0,No
+CUST00192,Premium,499,20,1.0,20,2,Wallet,Yes,2.0,Yes
+CUST00193,Premium,499,6,,14,2,UPI,Yes,3.0,No
+CUST00194,Standard,299,12,38.3,1,1,Debit Card,No,5.0,No
+CUST00195,Basic,149,2,52.7,16,1,Credit Card,YES,8.0,No
+CUST00196,Basic,149,7,66.8,11,4,Net Banking,No,6.0,Yes
+CUST00197,Standard,299,16,24.1,15,0,Wallet,Yes,6.0,No
+CUST00198,Premium,499,3,66.2,27,2,Debit Card,No,6.0,No
+CUST00199,Premium,499,45,31.9,17,3,Credit Card,Yes,3.0,No
+CUST00200,Standard,299,3,37.7,8,3,Debit Card,Yes,8.0,No
+CUST00201,Standard,299,27,50.5,22,1,UPI,Yes,9.0,No
+CUST00202,Basic,149,50,36.3,18,2,Debit Card,Yes,6.0,No
+CUST00203,Basic,149,43,60.0,7,0,UPI,Yes,7.0,No
+CUST00204,Premium,499,40,32.7,4,2,Wallet,No,7.0,Yes
+CUST00205,Standard,299,38,33.0,8,3,UPI,YES,4.0,Yes
+CUST00206,Basic,149,33,58.9,21,4,Debit Card,Yes,6.0,No
+CUST00207,Basic,149,28,26.3,13,3,Wallet,Yes,10.0,No
+CUST00208,Standard,299,1,44.5,16,1,UPI,Yes,6.0,No
+CUST00209,Basic,149,55,10.1,6,1,Credit Card,Yes,7.0,No
+CUST00210,Basic,149,8,72.8,21,3,Debit Card,No,5.0,No
+CUST00211,Standard,299,37,61.7,1,3,UPI,YES,6.0,No
+CUST00212,Standard,299,32,89.5,10,1,Net Banking,No,8.0,Yes
+CUST00213,Standard,299,60,64.1,18,1,Wallet,No,5.0,No
+CUST00214,Basic,149,48,19.7,7,3,Debit Card,No,10.0,Yes
+CUST00215,Standard,299,43,52.0,19,0,Credit Card,Yes,3.0,No
+CUST00216,Basic,149,37,23.5,9,2,Credit Card,Yes,5.0,No
+CUST00217,Basic,149,4,68.4,6,5,UPI,Yes,4.0,Yes
+CUST00218,Standard,299,30,20.2,24,3,UPI,No,9.0,Yes
+CUST00219,Standard,299,6,19.3,16,4,Debit Card,Yes,6.0,No
+CUST00220,Premium,499,46,11.0,19,3,Debit Card,Yes,6.0,No
+CUST00221,Standard,299,54,31.2,22,2,Wallet,No,7.0,No
+CUST00222,Standard,299,19,27.6,0,3,Wallet,Yes,9.0,No
+CUST00223,Basic,149,32,17.3,19,6,Credit Card,Yes,7.0,Yes
+CUST00224,Basic,149,9,75.8,10,0,UPI,Yes,9.0,No
+CUST00225,Basic,149,12,49.5,11,2,UPI,Yes,6.0,No
+CUST00226,Basic,149,11,47.4,18,1,Credit Card,Yes,5.0,Yes
+CUST00227,Premium,499,46,68.6,12,3,Debit Card,No,7.0,No
+CUST00228,Basic,149,55,44.6,19,0,Credit Card,No,5.0,No
+CUST00229,Premium,499,16,26.5,15,3,Debit Card,No,8.0,No
+CUST00230,Standard,299,1,9.4,16,1,UPI,YES,6.0,Yes
+CUST00231,Standard,299,45,25.5,12,4,Debit Card,Yes,6.0,Yes
+CUST00232,Standard,299,55,,8,1,Debit Card,Yes,2.0,Yes
+CUST00233,Standard,299,53,17.4,10,1,UPI,Yes,6.0,No
+CUST00234,Standard,299,21,46.4,14,1,Credit Card, yes,6.0,Yes
+CUST00235,Basic,149,30,58.6,28,3,UPI,Yes,9.0,No
+CUST00236,Standard,299,13,45.1,25,1,Debit Card,Yes,8.0,No
+CUST00237,Basic,149,34,47.2,10,5,Debit Card, yes,7.0,Yes
+CUST00238,Basic,149,4,51.8,15,3,Wallet,No,3.0,Yes
+CUST00239,Standard,299,28,46.8,13,2,Debit Card,Yes,6.0,No
+CUST00240,Basic,149,38,69.0,16,1,UPI,Yes,9.0,No
+CUST00241,Premium,499,58,21.3,17,1,Debit Card,Yes,6.0,No
+CUST00242,Premium,499,31,44.3,19,4,Net Banking,Yes,4.0,Yes
+CUST00243,Premium,499,59,7.3,0,2,Net Banking,Yes,9.0,No
+CUST00244,Basic,149,55,2.7,18,4,Credit Card,Yes,3.0,No
+CUST00245,Basic,149,27,38.5,12,1,UPI,Yes,6.0,No
+CUST00246,Premium,499,5,49.8,10,3,Credit Card,Yes,8.0,No
+CUST00247,Basic,149,25,69.4,21,2,Wallet,No,7.0,No
+CUST00248,Premium,499,3,83.6,25,3,Debit Card,Yes,4.0,No
+CUST00249,Premium,499,33,63.8,20,4,Net Banking,Yes,5.0,No
+CUST00250,Premium,499,4,53.1,11,4,Debit Card,Yes,5.0,No
+CUST00251,Basic,149,25,42.9,7,1,UPI,Yes,8.0,No
+CUST00252,Basic,149,20,12.4,0,4,Wallet,No,7.0,Yes
+CUST00253,Premium,499,34,37.4,16,4,Net Banking,Yes,6.0,No
+CUST00254,Basic,149,26,63.2,19,5,Credit Card,Yes,7.0,No
+CUST00255,Basic,149,5,56.2,14,3,UPI,Yes,5.0,Yes
+CUST00256,Standard,299,35,16.8,22,4,Debit Card,No,8.0,Yes
+CUST00257,Premium,499,28,51.1,6,0,Debit Card,Yes,7.0,Yes
+CUST00258,Standard,299,29,49.5,14,4,Debit Card,No,6.0,No
+CUST00259,Standard,299,9,46.3,13,1,Debit Card,Yes,6.0,Yes
+CUST00260,Basic,149,52,39.5,14,3,UPI,No,6.0,Yes
+CUST00261,Standard,299,38,52.0,23,2,Credit Card,No,8.0,No
+CUST00262,Premium,499,50,52.6,14,4,UPI,No,7.0,No
+CUST00263,Basic,149,6,28.5,13,2,Debit Card,Yes,6.0,No
+CUST00264,Standard,299,19,48.2,8,2,Debit Card,YES,5.0,No
+CUST00265,Premium,499,60,36.6,24,2,UPI,YES,8.0,No
+CUST00266,Standard,299,44,13.2,5,0,Credit Card,Yes,8.0,No
+CUST00267,Standard,299,57,29.9,11,1,Debit Card,Yes,5.0,Yes
+CUST00268,Standard,299,11,11.9,27,1,Debit Card,No,6.0,No
+CUST00269,Basic,149,2,57.6,18,4,Debit Card,Yes,6.0,Yes
+CUST00270,Basic,149,47,46.4,15,2,UPI,Yes,4.0,No
+CUST00271,Premium,499,44,33.6,15,3,Debit Card,Yes,7.0,Yes
+CUST00272,Premium,499,44,65.6,8,4,Credit Card,Yes,3.0,No
+CUST00273,Premium,499,9,41.2,15,3,Net Banking,No,4.0,Yes
+CUST00274,Premium,499,21,14.2,13,3,Wallet,No,5.0,Yes
+CUST00275,Standard,299,24,32.1,16,5,Credit Card,No,5.0,No
+CUST00276,Standard,299,34,,4,3,UPI,No,7.0,Yes
+CUST00277,Standard,299,22,27.9,18,3,Debit Card,Yes,7.0,No
+CUST00278,Standard,299,3,45.0,22,4,Debit Card,Yes,9.0,No
+CUST00279,Standard,299,12,53.4,14,7,Debit Card,Yes,,No
+CUST00280,Standard,299,28,50.6,20,2,UPI,Yes,7.0,No
+CUST00281,Premium,499,30,84.1,17,1,Credit Card,Yes,4.0,No
+CUST00282,Basic,149,26,18.8,11,1,Wallet,No,4.0,No
+CUST00283,Basic,149,48,,8,2,Debit Card,Yes,7.0,Yes
+CUST00284,Basic,149,21,19.1,9,5,Debit Card,Yes,7.0,Yes
+CUST00285,Standard,299,28,34.7,17,1,UPI,No,7.0,No
+CUST00286,Basic,149,56,59.8,15,4,Credit Card,Yes,9.0,No
+CUST00287,Standard,299,26,21.4,24,3,Debit Card,Yes,4.0,No
+CUST00288,Standard,299,33,60.0,21,0,Debit Card,Yes,10.0,No
+CUST00289,Basic,149,21,40.6,21,4,Debit Card,NO,4.0,No
+CUST00290,Standard,299,35,20.0,17,2,Debit Card,Yes,7.0,No
+CUST00291,Basic,149,52,8.5,8,7,Credit Card,No,4.0,Yes
+CUST00292,Basic,149,34,12.5,17,3,Credit Card,Yes,8.0,No
+CUST00293,Premium,499,41,28.0,15,4,Credit Card,No,4.0,No
+CUST00294,Basic,149,51,37.0,7,3,Wallet,Yes,1.0,No
+CUST00295,Basic,149,47,64.2,23,2,Credit Card,Yes,7.0,No
+CUST00296,Standard,299,18,54.4,23,1,Credit Card,Yes,6.0,Yes
+CUST00297,Standard,299,58,24.9,7,3,Wallet,Yes,9.0,No
+CUST00298,Basic,149,11,47.4,11,4,UPI,YES,7.0,Yes
+CUST00299,Standard,299,57,69.7,11,1,Debit Card,Yes,5.0,No
+CUST00300,Basic,149,23,73.7,19,1,Credit Card,Yes,5.0,No
+CUST00301,Basic,149,48,34.3,18,2,UPI,Yes,10.0,No
+CUST00302,Standard,299,22,57.2,15,2,Credit Card,Yes,5.0,No
+CUST00303,Standard,299,17,65.0,17,1,UPI,Yes,8.0,No
+CUST00304,Standard,299,5,12.9,6,2,Wallet,Yes,7.0,Yes
+CUST00305,Standard,299,44,,18,6,UPI,NO,8.0,No
+CUST00306,Premium,499,11,80.0,14,0,Credit Card,No,7.0,No
+CUST00307,Standard,299,30,34.6,10,1,UPI, yes,6.0,No
+CUST00308,Basic,149,15,1.0,4,2,UPI,No,3.0,Yes
+CUST00309,Standard,299,27,37.8,15,2,UPI,Yes,7.0,No
+CUST00310,Basic,149,35,60.2,17,6,Debit Card,No,6.0,Yes
+CUST00311,Basic,149,33,40.1,3,2,UPI,Yes,7.0,Yes
+CUST00312,Basic,149,20,52.9,15,3,UPI,Yes,8.0,No
+CUST00313,Basic,149,16,56.9,16,3,Wallet,Yes,6.0,No
+CUST00314,Premium,499,34,33.6,11,3,Net Banking,Yes,5.0,Yes
+CUST00315,Premium,499,2,30.7,18,2,Debit Card,Yes,8.0,Yes
+CUST00316,Standard,299,35,42.8,14,3,UPI,Yes,6.0,Yes
+CUST00317,Basic,149,40,43.2,17,3,Credit Card,Yes,6.0,Yes
+CUST00318,Basic,149,56,41.0,19,3,UPI,No,5.0,No
+CUST00319,Basic,149,28,41.7,19,3,Credit Card,Yes,8.0,Yes
+CUST00320,Basic,149,47,26.5,22,1,Debit Card,YES,6.0,No
+CUST00321,Standard,299,39,53.5,17,2,UPI,No,10.0,Yes
+CUST00322,Standard,299,6,50.8,12,2,Debit Card,Yes,7.0,No
+CUST00323,Standard,299,9,16.0,10,1,Net Banking,NO,4.0,Yes
+CUST00324,Basic,149,20,33.0,8,1,UPI,Yes,6.0,No
+CUST00325,Premium,499,60,41.7,16,2,Debit Card,Yes,8.0,No
+CUST00326,Standard,299,1,30.4,24,2,Debit Card,Yes,5.0,Yes
+CUST00327,Standard,299,8,51.5,12,3,Wallet,Yes,6.0,Yes
+CUST00328,Standard,299,55,38.8,18,5,Credit Card,Yes,8.0,No
+CUST00329,Basic,149,23,43.0,10,2,UPI,Yes,9.0,No
+CUST00330,Basic,149,3,32.8,16,3,UPI,Yes,5.0,No
+CUST00331,Basic,149,4,4.1,24,5,Wallet,Yes,6.0,No
+CUST00332,Standard,299,58,3.1,20,3,UPI,Yes,7.0,No
+CUST00333,Basic,149,25,50.6,4,6,UPI,YES,9.0,Yes
+CUST00334,Basic,149,47,44.8,19,7,Wallet,No,4.0,Yes
+CUST00335,Basic,149,38,47.9,19,5,Net Banking,Yes,7.0,No
+CUST00336,Basic,149,15,42.4,16,1,UPI,No,7.0,No
+CUST00337,Premium,499,21,43.9,20,1,Credit Card,Yes,5.0,No
+CUST00338,Standard,299,35,57.4,9,0,Debit Card,No,9.0,No
+CUST00339,Standard,299,57,48.0,15,2,UPI,Yes,8.0,No
+CUST00340,Basic,149,53,58.7,23,0,UPI,YES,10.0,No
+CUST00341,Standard,299,53,43.1,22,2,Debit Card,Yes,9.0,No
+CUST00342,Standard,299,46,34.6,19,3,Credit Card,Yes,7.0,No
+CUST00343,Basic,149,52,43.5,9,6,UPI,Yes,8.0,No
+CUST00344,Basic,149,14,24.9,8,2,Debit Card,Yes,7.0,Yes
+CUST00345,Basic,149,36,33.2,16,3,Credit Card,Yes,5.0,Yes
+CUST00346,Standard,299,12,43.2,16,4,Debit Card,Yes,4.0,Yes
+CUST00347,Standard,299,17,43.0,14,3,UPI,Yes,7.0,No
+CUST00348,Basic,149,39,38.1,9,2,Debit Card,Yes,7.0,Yes
+CUST00349,Basic,149,9,15.0,18,5,Credit Card,Yes,6.0,Yes
+CUST00350,Standard,299,35,51.5,16,2,Credit Card,No,6.0,Yes
+CUST00351,Standard,299,60,55.0,17,3,Debit Card,Yes,10.0,No
+CUST00352,Premium,499,13,69.6,19,3,UPI,No,2.0,Yes
+CUST00353,Standard,299,15,48.0,13,3,UPI,Yes,8.0,No
+CUST00354,Basic,149,18,40.0,12,2,Credit Card,Yes,8.0,No
+CUST00355,Basic,149,51,21.8,23,2,Debit Card,Yes,8.0,No
+CUST00356,Standard,299,33,66.9,10,0,Net Banking,Yes,4.0,Yes
+CUST00357,Basic,149,6,44.5,12,4,Credit Card,No,6.0,Yes
+CUST00358,Standard,299,59,43.5,24,2,UPI,Yes,6.0,No
+CUST00359,Premium,499,27,35.4,11,5,Debit Card, yes,7.0,Yes
+CUST00360,Standard,299,23,34.3,14,0,Credit Card,Yes,4.0,Yes
+CUST00361,Basic,149,59,52.4,12,3,Credit Card,Yes,7.0,No
+CUST00362,Standard,299,27,21.6,3,0,UPI,Yes,5.0,Yes
+CUST00363,Standard,299,34,69.3,14,4,Credit Card,YES,6.0,No
+CUST00364,Standard,299,56,65.3,8,2,Credit Card,Yes,9.0,No
+CUST00365,Premium,499,46,33.6,17,3,Debit Card,Yes,8.0,No
+CUST00366,Basic,149,38,24.5,23,1,Credit Card,Yes,7.0,No
+CUST00367,Premium,499,14,3.7,0,1,Debit Card,No,4.0,Yes
+CUST00368,Premium,499,36,,12,1,Credit Card,Yes,7.0,No
+CUST00369,Basic,149,53,53.1,18,1,Debit Card,Yes,7.0,No
+CUST00370,Basic,149,8,45.7,0,1,UPI,Yes,2.0,Yes
+CUST00371,Basic,149,35,48.9,24,0,UPI,Yes,7.0,No
+CUST00372,Basic,149,19,6.8,18,1,Debit Card,No,4.0,Yes
+CUST00373,Basic,149,30,32.9,23,1,Credit Card,No,4.0,No
+CUST00374,Standard,299,14,64.6,11,0,UPI,YES,4.0,No
+CUST00375,Basic,149,59,38.3,12,4,Credit Card,Yes,2.0,No
+CUST00376,Basic,149,20,,14,1,Credit Card,Yes,6.0,Yes
+CUST00377,Premium,499,49,38.0,30,2,UPI,No,4.0,No
+CUST00378,Basic,149,25,26.1,24,1,Wallet,Yes,9.0,No
+CUST00379,Premium,499,40,46.0,16,3,Debit Card,No,6.0,No
+CUST00380,Basic,149,24,40.4,17,3,Credit Card,Yes,5.0,Yes
+CUST00381,Basic,149,14,49.8,19,4,Net Banking,Yes,3.0,Yes
+CUST00382,Standard,299,26,18.1,30,1,Credit Card,NO,6.0,No
+CUST00383,Standard,299,38,31.9,18,2,Net Banking,No,9.0,No
+CUST00384,Premium,499,23,59.6,15,1,Debit Card,Yes,10.0,No
+CUST00385,Standard,299,22,15.6,13,2,Debit Card,No,6.0,Yes
+CUST00386,Premium,499,48,21.9,17,3,UPI,No,6.0,No
+CUST00387,Basic,149,57,43.6,11,2,Wallet,No,8.0,No
+CUST00388,Basic,149,19,45.2,18,4,Net Banking,No,4.0,Yes
+CUST00389,Standard,299,46,31.2,5,3,Debit Card,Yes,7.0,No
+CUST00390,Premium,499,51,35.0,13,3,UPI,No,10.0,No
+CUST00391,Premium,499,3,49.6,20,3,UPI,No,8.0,Yes
+CUST00392,Basic,149,42,55.3,18,1,UPI,Yes,8.0,No
+CUST00393,Basic,149,19,20.8,12,3,Net Banking,Yes,9.0,No
+CUST00394,Standard,299,9,46.6,13,3,Credit Card,Yes,8.0,No
+CUST00395,Basic,149,28,67.2,22,0,Debit Card,No,6.0,No
+CUST00396,Premium,499,20,37.9,7,1,Wallet,No,4.0,No
+CUST00397,Premium,499,45,20.6,7,1,Wallet,Yes,6.0,No
+CUST00398,Basic,149,7,19.7,8,3,Credit Card,Yes,5.0,Yes
+CUST00399,Standard,299,14,37.1,15,3,Credit Card,Yes,6.0,Yes
+CUST00400,Standard,299,9,58.6,6,2,Wallet,Yes,5.0,Yes
+CUST00401,Basic,149,59,39.3,22,2,Debit Card,YES,6.0,No
+CUST00402,Premium,499,60,43.4,9,5,UPI,Yes,4.0,No
+CUST00403,Standard,299,55,22.1,17,0,Credit Card,No,5.0,No
+CUST00404,Premium,499,57,57.7,11,1,Net Banking,Yes,7.0,No
+CUST00405,Basic,149,60,19.4,15,2,Credit Card,No,8.0,No
+CUST00406,Premium,499,19,30.9,4,2,Credit Card, yes,7.0,No
+CUST00407,Basic,149,47,51.3,22,2,Credit Card,No,6.0,Yes
+CUST00408,Basic,149,52,3.3,8,4,Wallet,Yes,7.0,Yes
+CUST00409,Premium,499,14,43.1,8,3,UPI,Yes,10.0,No
+CUST00410,Basic,149,56,21.3,30,3,UPI,Yes,5.0,No
+CUST00411,Basic,149,38,40.3,19,1,Debit Card,YES,10.0,No
+CUST00412,Premium,499,53,33.7,22,0,Wallet,Yes,4.0,No
+CUST00413,Premium,499,36,77.9,18,3,UPI,Yes,3.0,No
+CUST00414,Standard,299,40,32.9,12,0,UPI,No,6.0,No
+CUST00415,Standard,299,17,73.2,6,1,Wallet,Yes,6.0,No
+CUST00416,Basic,149,30,50.6,13,2,Debit Card,No,4.0,Yes
+CUST00417,Basic,149,9,25.6,8,2,UPI,Yes,6.0,No
+CUST00418,Basic,149,33,46.0,9,1,Wallet,No,7.0,No
+CUST00419,Standard,299,56,34.5,4,2,UPI,Yes,5.0,No
+CUST00420,Standard,299,52,44.4,16,3,UPI,Yes,9.0,No
+CUST00421,Standard,299,25,27.1,26,5,Credit Card,YES,9.0,No
+CUST00422,Standard,299,14,70.4,19,2,UPI,No,9.0,No
+CUST00423,Basic,149,11,56.7,14,3,UPI,Yes,5.0,Yes
+CUST00424,Standard,299,53,40.6,15,2,Credit Card,Yes,5.0,No
+CUST00425,Basic,149,35,71.1,0,3,Net Banking,Yes,6.0,No
+CUST00426,Standard,299,41,41.3,12,1,Debit Card, yes,6.0,Yes
+CUST00427,Basic,149,59,59.8,5,3,Debit Card,Yes,6.0,No
+CUST00428,Premium,499,14,40.7,16,1,UPI,Yes,8.0,No
+CUST00429,Basic,149,30,47.1,13,0,Debit Card,No,8.0,No
+CUST00430,Basic,149,41,38.5,9,4,Credit Card,Yes,5.0,Yes
+CUST00431,Basic,149,4,41.7,16,3,Debit Card,No,4.0,Yes
+CUST00432,Standard,299,59,43.1,16,1,Credit Card,Yes,4.0,No
+CUST00433,Standard,299,4,27.9,26,0,Credit Card,Yes,5.0,Yes
+CUST00434,Basic,149,28,32.8,20,3,Credit Card,No,8.0,No
+CUST00435,Basic,149,8,36.1,17,2,Credit Card,Yes,7.0,No
+CUST00436,Standard,299,2,44.1,8,1,Debit Card,Yes,8.0,No
+CUST00437,Basic,149,41,39.4,7,1,UPI,No,3.0,No
+CUST00438,Premium,499,46,61.1,19,3,Wallet,Yes,7.0,No
+CUST00439,Standard,299,22,55.2,14,4,UPI,Yes,7.0,Yes
+CUST00440,Basic,149,41,36.5,17,3,UPI,Yes,9.0,No
+CUST00441,Basic,149,56,64.9,22,4,Debit Card, yes,6.0,No
+CUST00442,Premium,499,55,73.7,4,5,UPI,Yes,6.0,No
+CUST00443,Basic,149,16,,25,6,UPI,Yes,10.0,No
+CUST00444,Basic,149,29,56.8,22,2,Debit Card,YES,6.0,No
+CUST00445,Premium,499,49,27.5,1,2,Credit Card,No,7.0,No
+CUST00446,Premium,499,48,54.4,30,4,Debit Card,Yes,7.0,No
+CUST00447,Premium,499,30,62.3,17,8,UPI, yes,3.0,No
+CUST00448,Standard,299,12,,12,3,Debit Card,Yes,7.0,Yes
+CUST00449,Basic,149,35,6.7,19,1,Net Banking,No,,Yes
+CUST00450,Basic,149,11,55.0,8,3,Credit Card,No,6.0,Yes
+CUST00451,Standard,299,46,42.4,19,4,Credit Card,No,6.0,No
+CUST00452,Standard,299,50,10.0,9,1,UPI,No,5.0,Yes
+CUST00453,Basic,149,21,85.5,29,3,Net Banking,Yes,8.0,No
+CUST00454,Premium,499,21,51.2,15,0,Debit Card,Yes,7.0,No
+CUST00455,Basic,149,5,52.1,20,1,UPI,Yes,4.0,Yes
+CUST00456,Standard,299,48,64.6,9,3,Credit Card,Yes,4.0,No
+CUST00457,Basic,149,20,29.5,21,0,UPI,YES,8.0,No
+CUST00458,Standard,299,37,42.3,15,1,UPI,Yes,6.0,No
+CUST00459,Basic,149,3,16.3,5,3,Net Banking,Yes,4.0,Yes
+CUST00460,Basic,149,44,29.1,13,2,Credit Card,No,6.0,Yes
+CUST00461,Basic,149,33,46.9,29,2,Debit Card,Yes,6.0,No
+CUST00462,Standard,299,53,10.0,21,7,UPI,Yes,4.0,No
+CUST00463,Standard,299,9,28.5,12,1,Credit Card,Yes,5.0,Yes
+CUST00464,Standard,299,9,23.3,2,2,UPI,Yes,8.0,No
+CUST00465,Premium,499,4,42.6,9,1,UPI,Yes,10.0,No
+CUST00466,Basic,149,35,50.3,5,1,Debit Card,Yes,7.0,No
+CUST00467,Basic,149,17,53.4,2,2,Net Banking,Yes,4.0,No
+CUST00468,Premium,499,34,58.0,20,3,Debit Card,Yes,6.0,No
+CUST00469,Basic,149,24,64.7,15,3,Wallet,Yes,7.0,No
+CUST00470,Premium,499,32,50.9,28,3,Net Banking,No,8.0,No
+CUST00471,Basic,149,1,74.0,8,5,UPI,Yes,8.0,Yes
+CUST00472,Premium,499,8,42.2,15,3,Credit Card,Yes,9.0,No
+CUST00473,Basic,149,45,36.9,5,5,Wallet,No,6.0,Yes
+CUST00474,Premium,499,23,50.9,11,6,UPI, no,7.0,No
+CUST00475,Standard,299,47,36.1,13,0,Credit Card,Yes,3.0,No
+CUST00476,Premium,499,40,73.3,12,0,Debit Card,NO,4.0,No
+CUST00477,Basic,149,12,60.4,15,2,Debit Card,No,4.0,Yes
+CUST00478,Standard,299,54,53.5,22,5,Wallet,No,5.0,No
+CUST00479,Premium,499,12,42.4,21,3,Net Banking,No,4.0,No
+CUST00480,Standard,299,46,32.7,10,1,Wallet,No,4.0,Yes
+CUST00481,Standard,299,47,52.6,15,3,UPI,Yes,9.0,No
+CUST00482,Standard,299,15,19.7,21,0,Debit Card,Yes,3.0,Yes
+CUST00483,Standard,299,41,67.6,22,1,Credit Card,Yes,6.0,No
+CUST00484,Standard,299,19,36.8,10,1,Credit Card,Yes,8.0,No
+CUST00485,Standard,299,26,45.5,20,1,Credit Card,Yes,,No
+CUST00486,Premium,499,52,23.6,17,1,UPI,No,9.0,No
+CUST00487,Basic,149,29,53.0,8,1,Wallet,No,5.0,No
+CUST00488,Basic,149,22,31.8,21,0,Wallet, yes,10.0,No
+CUST00489,Premium,499,40,51.7,16,0,Debit Card,Yes,3.0,No
+CUST00490,Premium,499,21,53.6,3,2,UPI,Yes,9.0,No
+CUST00491,Standard,299,51,28.3,13,5,UPI,Yes,5.0,No
+CUST00492,Standard,299,38,19.8,15,4,Debit Card,Yes,9.0,No
+CUST00493,Basic,149,20,67.6,11,2,UPI,Yes,,No
+CUST00494,Basic,149,57,36.5,24,1,Debit Card,Yes,9.0,No
+CUST00495,Standard,299,29,44.0,24,2,Wallet,Yes,9.0,No
+CUST00496,Basic,149,51,48.7,12,1,UPI,Yes,5.0,No
+CUST00497,Standard,299,4,17.4,12,2,UPI,Yes,9.0,Yes
+CUST00498,Basic,149,55,48.3,14,3,Credit Card, yes,6.0,No
+CUST00499,Premium,499,7,41.8,14,6,Credit Card,Yes,4.0,Yes
+CUST00500,Premium,499,28,28.4,11,1,Debit Card,No,8.0,No
+CUST00501,Standard,299,28,19.2,0,4,UPI,YES,4.0,Yes
+CUST00502,Standard,299,4,50.9,27,2,Wallet,Yes,5.0,No
+CUST00503,Basic,149,22,60.3,15,3,Debit Card,Yes,5.0,Yes
+CUST00504,Premium,499,12,43.2,14,4,UPI,Yes,,No
+CUST00505,Standard,299,45,14.2,17,1,Debit Card,NO,5.0,No
+CUST00506,Basic,149,3,21.0,14,0,Debit Card,YES,4.0,Yes
+CUST00507,Premium,499,22,32.2,12,7,UPI,No,4.0,Yes
+CUST00508,Premium,499,44,68.2,8,1,UPI,Yes,5.0,No
+CUST00509,Premium,499,2,35.6,2,5,Credit Card,Yes,7.0,Yes
+CUST00510,Standard,299,24,31.6,6,1,Debit Card,No,8.0,No
+CUST00511,Standard,299,34,9.9,7,2,Debit Card,No,8.0,No
+CUST00512,Basic,149,27,28.2,20,2,Credit Card,No,6.0,Yes
+CUST00513,Premium,499,55,17.8,20,2,Wallet,Yes,6.0,Yes
+CUST00514,Premium,499,41,21.9,9,6,UPI,Yes,6.0,Yes
+CUST00515,Basic,149,1,42.2,0,2,Credit Card,No,7.0,Yes
+CUST00516,Basic,149,8,32.8,15,2,Credit Card,Yes,9.0,No
+CUST00517,Basic,149,23,70.6,12,6,Wallet,No,6.0,Yes
+CUST00518,Premium,499,38,59.4,12,3,UPI,No,8.0,No
+CUST00519,Premium,499,6,29.0,22,3,UPI, no,4.0,No
+CUST00520,Basic,149,22,23.5,16,5,Credit Card,No,8.0,Yes
+CUST00521,Standard,299,25,64.9,8,2,Net Banking,Yes,7.0,No
+CUST00522,Basic,149,18,69.9,7,1,Debit Card,Yes,4.0,No
+CUST00523,Premium,499,17,1.0,13,4,UPI,YES,9.0,No
+CUST00524,Premium,499,12,41.7,9,0,Wallet,Yes,4.0,Yes
+CUST00525,Premium,499,6,35.5,14,2,Credit Card,Yes,,Yes
+CUST00526,Standard,299,26,51.7,22,4,Debit Card,Yes,8.0,No
+CUST00527,Basic,149,27,75.0,5,7,Credit Card,No,7.0,No
+CUST00528,Basic,149,8,31.3,16,3,Debit Card,No,4.0,Yes
+CUST00529,Basic,149,19,2.9,21,1,Debit Card,Yes,7.0,Yes
+CUST00530,Premium,499,60,50.4,14,1,Wallet,Yes,9.0,No
+CUST00531,Premium,499,42,65.0,20,2,Debit Card,No,7.0,Yes
+CUST00532,Premium,499,1,34.5,13,4,UPI,No,10.0,Yes
+CUST00533,Premium,499,57,27.3,16,3,Net Banking,No,5.0,Yes
+CUST00534,Standard,299,29,32.1,18,5,Wallet,Yes,2.0,Yes
+CUST00535,Standard,299,45,55.3,11,3,UPI,No,4.0,No
+CUST00536,Premium,499,49,,29,2,Debit Card,Yes,2.0,Yes
+CUST00537,Premium,499,35,45.9,19,6,Credit Card,No,10.0,Yes
+CUST00538,Basic,149,40,40.5,24,1,Credit Card,No,6.0,Yes
+CUST00539,Standard,299,14,38.6,22,5,UPI,No,,Yes
+CUST00540,Basic,149,35,52.6,17,3,Credit Card,Yes,6.0,No
+CUST00541,Premium,499,48,31.4,25,5,Debit Card,No,5.0,Yes
+CUST00542,Standard,299,45,32.2,16,2,Credit Card,Yes,3.0,Yes
+CUST00543,Basic,149,20,54.4,10,4,UPI,Yes,6.0,No
+CUST00544,Standard,299,56,22.2,15,4,Debit Card,No,8.0,No
+CUST00545,Standard,299,49,24.2,8,4,Credit Card, yes,6.0,Yes
+CUST00546,Basic,149,13,17.3,0,3,Debit Card,Yes,3.0,Yes
+CUST00547,Basic,149,38,55.3,9,5,UPI,No,8.0,No
+CUST00548,Standard,299,49,38.1,16,0,UPI,No,,No
+CUST00549,Standard,299,46,16.4,22,3,Debit Card,No,5.0,Yes
+CUST00550,Standard,299,49,55.4,9,3,Net Banking, yes,5.0,No
+CUST00551,Standard,299,8,30.0,22,3,Credit Card,No,3.0,Yes
+CUST00552,Premium,499,43,24.3,7,4,Credit Card,Yes,8.0,No
+CUST00553,Standard,299,20,36.5,9,3,Credit Card,No,6.0,Yes
+CUST00554,Standard,299,60,66.6,25,1,UPI,Yes,1.0,No
+CUST00555,Premium,499,33,32.9,15,6,UPI, no,4.0,Yes
+CUST00556,Basic,149,26,50.4,14,1,Credit Card,Yes,8.0,No
+CUST00557,Basic,149,39,53.1,17,4,UPI,No,6.0,No
+CUST00558,Basic,149,21,48.0,7,3,Debit Card,Yes,,Yes
+CUST00559,Standard,299,53,,13,6,Wallet,Yes,7.0,No
+CUST00560,Standard,299,49,27.3,15,1,UPI, yes,5.0,No
+CUST00561,Standard,299,42,21.2,24,3,UPI,No,5.0,No
+CUST00562,Basic,149,43,20.9,3,1,UPI,Yes,6.0,No
+CUST00563,Basic,149,54,37.4,27,3,Wallet,Yes,10.0,No
+CUST00564,Basic,149,41,23.0,14,0,Wallet,Yes,10.0,No
+CUST00565,Basic,149,9,42.7,7,1,UPI,No,3.0,Yes
+CUST00566,Standard,299,24,41.4,6,1,Debit Card,YES,6.0,Yes
+CUST00567,Basic,149,37,58.3,17,2,Debit Card,Yes,4.0,No
+CUST00568,Basic,149,49,45.2,6,4,Debit Card,Yes,4.0,No
+CUST00569,Premium,499,41,32.5,11,3,UPI,No,3.0,Yes
+CUST00570,Basic,149,17,47.4,13,2,Debit Card,Yes,5.0,Yes
+CUST00571,Standard,299,24,21.5,23,3,Wallet,No,4.0,Yes
+CUST00572,Standard,299,21,39.3,22,2,Debit Card,No,9.0,No
+CUST00573,Basic,149,51,45.7,10,0,Net Banking,Yes,5.0,Yes
+CUST00574,Standard,299,59,,14,3,Debit Card,Yes,3.0,No
+CUST00575,Premium,499,39,47.5,4,2,UPI,No,6.0,No
+CUST00576,Premium,499,55,28.4,1,3,Debit Card,No,6.0,Yes
+CUST00577,Basic,149,41,60.7,6,3,UPI, no,6.0,No
+CUST00578,Premium,499,39,,23,2,Debit Card,YES,8.0,No
+CUST00579,Standard,299,13,11.2,20,1,Debit Card,Yes,9.0,Yes
+CUST00580,Basic,149,11,18.1,18,1,Net Banking,Yes,6.0,No
+CUST00581,Standard,299,46,40.8,5,3,Credit Card,Yes,7.0,No
+CUST00582,Premium,499,19,35.4,10,2,Debit Card,Yes,,Yes
+CUST00583,Standard,299,11,74.1,9,2,Credit Card,Yes,8.0,No
+CUST00584,Basic,149,13,44.0,14,5,Net Banking,Yes,4.0,Yes
+CUST00585,Standard,299,46,65.1,13,3,Debit Card,Yes,8.0,No
+CUST00586,Basic,149,45,3.1,8,2,UPI,Yes,7.0,Yes
+CUST00587,Basic,149,1,54.7,17,1,Credit Card,Yes,5.0,No
+CUST00588,Basic,149,40,,17,4,Debit Card,No,10.0,No
+CUST00589,Basic,149,44,26.8,10,4,Net Banking,Yes,4.0,No
+CUST00590,Basic,149,19,35.5,17,0,Credit Card,Yes,7.0,No
+CUST00591,Basic,149,12,14.4,23,2,UPI,YES,5.0,Yes
+CUST00592,Standard,299,8,48.0,25,4,Credit Card,Yes,8.0,No
+CUST00593,Basic,149,8,43.4,18,3,Debit Card,Yes,10.0,No
+CUST00594,Basic,149,53,44.8,18,2,UPI,YES,8.0,No
+CUST00595,Premium,499,45,56.0,13,1,UPI,Yes,6.0,No
+CUST00596,Standard,299,12,67.3,22,1,UPI,No,8.0,No
+CUST00597,Standard,299,48,33.5,8,0,UPI,Yes,5.0,No
+CUST00598,Basic,149,33,48.6,21,2,Debit Card,Yes,7.0,No
+CUST00599,Basic,149,45,45.3,13,4,Debit Card,No,7.0,No
+CUST00600,Basic,149,26,46.8,25,3,Credit Card,Yes,4.0,No
+CUST00601,Basic,149,39,47.1,19,5,UPI,No,10.0,No
+CUST00602,Basic,149,28,68.6,15,7,Net Banking,Yes,9.0,No
+CUST00603,Basic,149,58,31.7,13,2,Credit Card,YES,5.0,Yes
+CUST00604,Basic,149,5,12.5,19,1,Credit Card,YES,9.0,Yes
+CUST00605,Basic,149,8,27.4,18,6,Credit Card, no,4.0,Yes
+CUST00606,Standard,299,25,53.6,12,3,Wallet,Yes,7.0,No
+CUST00607,Basic,149,27,40.4,16,2,Net Banking,Yes,,No
+CUST00608,Basic,149,46,31.6,21,2,Debit Card,Yes,10.0,No
+CUST00609,Standard,299,23,20.6,5,2,Debit Card,Yes,7.0,No
+CUST00610,Standard,299,30,44.0,20,3,Debit Card, no,3.0,No
+CUST00611,Basic,149,45,51.6,19,1,UPI,Yes,9.0,No
+CUST00612,Standard,299,47,45.5,23,7,UPI, no,6.0,Yes
+CUST00613,Standard,299,23,35.4,10,2,Debit Card,Yes,6.0,No
+CUST00614,Basic,149,49,,15,2,Net Banking,No,7.0,No
+CUST00615,Premium,499,47,42.5,16,2,UPI,Yes,5.0,No
+CUST00616,Premium,499,20,43.4,20,2,Credit Card,No,10.0,No
+CUST00617,Basic,149,18,18.7,18,5,UPI,Yes,8.0,No
+CUST00618,Basic,149,18,43.6,6,0,Debit Card,No,4.0,Yes
+CUST00619,Premium,499,2,32.1,17,1,Wallet,No,5.0,Yes
+CUST00620,Standard,299,4,58.7,29,6,Debit Card,Yes,4.0,No
+CUST00621,Basic,149,30,42.4,19,4,Debit Card,No,8.0,No
+CUST00622,Basic,149,33,55.0,26,0,UPI,Yes,6.0,No
+CUST00623,Basic,149,36,34.6,22,5,UPI,No,5.0,No
+CUST00624,Standard,299,18,35.2,25,2,Debit Card,Yes,10.0,No
+CUST00625,Standard,299,37,66.9,17,3,Wallet,Yes,8.0,No
+CUST00626,Basic,149,19,47.9,19,0,Debit Card,No,7.0,No
+CUST00627,Standard,299,47,27.1,17,1,Debit Card,Yes,7.0,No
+CUST00628,Standard,299,28,56.1,15,0,Net Banking,Yes,4.0,No
+CUST00629,Basic,149,40,30.4,20,0,Credit Card,No,8.0,No
+CUST00630,Basic,149,20,44.1,11,2,Credit Card,Yes,6.0,No
+CUST00631,Standard,299,49,73.1,28,2,UPI,Yes,8.0,No
+CUST00632,Premium,499,33,,9,3,Credit Card,Yes,8.0,No
+CUST00633,Standard,299,12,36.8,21,3,Wallet,No,6.0,No
+CUST00634,Standard,299,58,47.3,25,3,Debit Card,No,6.0,No
+CUST00635,Basic,149,51,53.8,14,3,UPI,No,10.0,No
+CUST00636,Basic,149,15,17.7,7,2,Credit Card,No,4.0,Yes
+CUST00637,Standard,299,41,12.4,23,0,Debit Card,Yes,5.0,No
+CUST00638,Basic,149,39,59.6,16,4,UPI,Yes,9.0,No
+CUST00639,Basic,149,2,27.0,21,7,UPI,Yes,9.0,No
+CUST00640,Basic,149,29,26.3,14,0,UPI,Yes,6.0,No
+CUST00641,Basic,149,41,67.9,27,2,Debit Card,Yes,5.0,No
+CUST00642,Basic,149,10,41.3,0,3,UPI,No,5.0,Yes
+CUST00643,Basic,149,2,41.4,18,3,Debit Card,NO,4.0,Yes
+CUST00644,Basic,149,51,36.8,24,2,UPI,Yes,,No
+CUST00645,Basic,149,11,18.0,16,3,UPI,No,6.0,Yes
+CUST00646,Premium,499,13,52.2,17,3,Credit Card,No,7.0,No
+CUST00647,Standard,299,10,47.4,12,3,UPI,No,7.0,No
+CUST00648,Standard,299,14,43.0,15,2,Credit Card,Yes,9.0,Yes
+CUST00649,Standard,299,18,37.9,3,2,UPI,Yes,6.0,No
+CUST00650,Standard,299,51,34.7,10,4,UPI,Yes,6.0,Yes
+CUST00651,Basic,149,54,56.4,9,2,Credit Card,Yes,8.0,No
+CUST00652,Standard,299,9,37.5,20,2,Wallet,Yes,3.0,Yes
+CUST00653,Standard,299,57,38.8,11,5,Debit Card,No,,No
+CUST00654,Standard,299,39,49.5,11,2,Wallet,Yes,10.0,No
+CUST00655,Basic,149,28,,12,4,Credit Card,Yes,7.0,No
+CUST00656,Basic,149,3,69.6,10,2,Wallet,Yes,5.0,Yes
+CUST00657,Basic,149,20,8.3,17,3,Credit Card,Yes,8.0,No
+CUST00658,Basic,149,6,45.4,18,0,Debit Card,Yes,6.0,No
+CUST00659,Standard,299,27,27.3,21,1,Wallet,Yes,7.0,No
+CUST00660,Standard,299,53,23.0,20,2,Credit Card,No,7.0,No
+CUST00661,Basic,149,2,31.8,19,3,Credit Card,YES,5.0,No
+CUST00662,Premium,499,29,41.0,13,2,UPI,No,7.0,No
+CUST00663,Standard,299,38,41.8,12,4,UPI,Yes,4.0,Yes
+CUST00664,Basic,149,3,12.7,9,7,UPI,Yes,2.0,Yes
+CUST00665,Basic,149,16,30.3,9,3,Credit Card,Yes,7.0,No
+CUST00666,Basic,149,30,45.1,16,1,UPI,No,9.0,No
+CUST00667,Basic,149,40,24.2,10,1,Credit Card,No,5.0,Yes
+CUST00668,Basic,149,2,19.9,25,2,Wallet,Yes,5.0,Yes
+CUST00669,Basic,149,17,1.0,15,0,UPI,Yes,8.0,No
+CUST00670,Basic,149,41,28.1,26,3,UPI,Yes,6.0,No
+CUST00671,Basic,149,12,19.3,19,1,Credit Card,No,5.0,Yes
+CUST00672,Premium,499,35,,10,2,Net Banking,YES,7.0,Yes
+CUST00673,Basic,149,43,35.1,15,2,UPI,Yes,7.0,No
+CUST00674,Standard,299,1,29.2,3,0,Net Banking,Yes,4.0,Yes
+CUST00675,Basic,149,55,,16,3,Debit Card,Yes,6.0,No
+CUST00676,Premium,499,45,,10,1,UPI,No,7.0,No
+CUST00677,Basic,149,15,45.4,7,4,UPI,Yes,5.0,Yes
+CUST00678,Basic,149,26,53.6,26,3,Credit Card,Yes,8.0,No
+CUST00679,Premium,499,37,32.9,22,4,Debit Card,YES,7.0,No
+CUST00680,Premium,499,21,35.2,22,1,Credit Card,Yes,6.0,No
+CUST00681,Premium,499,49,40.1,20,2,Debit Card,Yes,7.0,No
+CUST00682,Basic,149,31,68.4,6,1,Debit Card,No,6.0,No
+CUST00683,Basic,149,25,11.8,12,0,Debit Card,Yes,6.0,Yes
+CUST00684,Standard,299,23,32.5,13,4,UPI,Yes,6.0,No
+CUST00685,Premium,499,24,9.0,3,4,UPI,Yes,3.0,No
+CUST00686,Standard,299,57,46.5,11,0,Credit Card,NO,7.0,Yes
+CUST00687,Standard,299,38,37.4,11,1,UPI,Yes,7.0,No
+CUST00688,Basic,149,28,43.7,16,4,Wallet,No,10.0,Yes
+CUST00689,Standard,299,21,42.8,30,2,Debit Card,Yes,7.0,No
+CUST00690,Basic,149,54,57.8,15,3,Credit Card,NO,5.0,Yes
+CUST00691,Basic,149,43,49.7,16,4,UPI,No,3.0,Yes
+CUST00692,Basic,149,18,54.9,13,2,UPI,Yes,4.0,No
+CUST00693,Standard,299,36,20.8,20,5,UPI,Yes,6.0,No
+CUST00694,Basic,149,35,,7,3,UPI,No,6.0,No
+CUST00695,Basic,149,45,27.0,28,2,Credit Card,No,6.0,No
+CUST00696,Standard,299,55,28.0,14,4,Net Banking,No,6.0,No
+CUST00697,Basic,149,9,44.9,12,1,Debit Card,No,6.0,No
+CUST00698,Standard,299,53,45.4,22,3,Credit Card,Yes,6.0,No
+CUST00699,Basic,149,38,20.7,9,1,Credit Card,Yes,7.0,Yes
+CUST00700,Standard,299,58,36.9,20,2,Debit Card,No,5.0,No
+CUST00701,Standard,299,30,66.8,25,1,UPI,No,4.0,No
+CUST00702,Basic,149,60,13.6,13,2,UPI,Yes,6.0,No
+CUST00703,Basic,149,44,66.7,29,2,Wallet,YES,7.0,No
+CUST00704,Basic,149,34,35.6,20,4,Credit Card,Yes,4.0,No
+CUST00705,Basic,149,32,1.0,20,2,Wallet,Yes,5.0,No
+CUST00706,Premium,499,3,15.4,25,2,UPI,Yes,6.0,No
+CUST00707,Basic,149,3,22.7,26,1,Debit Card,Yes,6.0,No
+CUST00708,Premium,499,28,28.8,17,2,Net Banking, yes,8.0,No
+CUST00709,Basic,149,44,38.1,21,2,UPI,No,8.0,No
+CUST00710,Standard,299,15,1.0,25,2,Debit Card,No,7.0,Yes
+CUST00711,Standard,299,41,43.4,7,2,Net Banking,No,9.0,No
+CUST00712,Standard,299,23,21.0,3,1,UPI,No,6.0,No
+CUST00713,Standard,299,40,65.0,15,5,UPI,Yes,8.0,No
+CUST00714,Basic,149,11,35.1,3,0,Net Banking,No,5.0,Yes
+CUST00715,Basic,149,48,57.0,13,1,Debit Card,Yes,7.0,No
+CUST00716,Premium,499,32,60.0,17,1,UPI,No,8.0,Yes
+CUST00717,Premium,499,58,59.5,13,3,UPI,Yes,7.0,No
+CUST00718,Premium,499,59,29.8,14,4,Debit Card,No,5.0,No
+CUST00719,Basic,149,57,,8,3,Credit Card,YES,3.0,Yes
+CUST00720,Standard,299,54,36.0,21,4,UPI,Yes,8.0,No
+CUST00721,Premium,499,36,51.5,8,3,Credit Card,Yes,6.0,No
+CUST00722,Basic,149,60,30.8,0,1,UPI,Yes,6.0,No
+CUST00723,Basic,149,33,37.9,14,0,Wallet, yes,10.0,No
+CUST00724,Standard,299,24,44.9,21,3,Debit Card,Yes,5.0,No
+CUST00725,Standard,299,39,23.7,16,3,Credit Card,No,8.0,No
+CUST00726,Premium,499,34,22.6,7,5,Credit Card,Yes,5.0,Yes
+CUST00727,Basic,149,56,37.2,16,2,UPI,Yes,6.0,No
+CUST00728,Standard,299,28,39.5,18,2,Wallet,Yes,4.0,Yes
+CUST00729,Basic,149,37,47.8,16,3,UPI,Yes,5.0,Yes
+CUST00730,Basic,149,7,,13,3,Credit Card,No,7.0,Yes
+CUST00731,Basic,149,4,,18,3,UPI,YES,9.0,No
+CUST00732,Premium,499,37,25.4,3,4,UPI,No,7.0,Yes
+CUST00733,Standard,299,56,22.5,9,4,Debit Card,Yes,7.0,No
+CUST00734,Standard,299,1,65.4,6,1,UPI,No,10.0,No
+CUST00735,Basic,149,1,37.8,24,2,Debit Card,No,8.0,Yes
+CUST00736,Premium,499,47,40.3,20,1,UPI,No,5.0,No
+CUST00737,Basic,149,20,41.0,16,2,Debit Card,Yes,3.0,Yes
+CUST00738,Premium,499,19,27.1,5,4,Debit Card,Yes,7.0,Yes
+CUST00739,Basic,149,29,68.2,20,1,Net Banking,Yes,4.0,No
+CUST00740,Basic,149,10,47.4,25,2,UPI,No,4.0,Yes
+CUST00741,Standard,299,60,40.7,19,2,Debit Card,Yes,7.0,No
+CUST00742,Basic,149,18,20.1,15,1,Wallet,No,9.0,Yes
+CUST00743,Standard,299,28,19.1,19,1,UPI,Yes,6.0,No
+CUST00744,Standard,299,35,34.4,17,2,Credit Card,Yes,4.0,No
+CUST00745,Basic,149,43,27.4,21,0,UPI,Yes,6.0,No
+CUST00746,Premium,499,47,20.8,21,2,Net Banking,YES,6.0,No
+CUST00747,Basic,149,31,33.3,13,0,UPI,No,7.0,No
+CUST00748,Standard,299,27,36.1,10,0,Credit Card,Yes,4.0,Yes
+CUST00749,Premium,499,11,42.6,12,1,UPI,Yes,5.0,No
+CUST00750,Standard,299,49,30.9,19,3,UPI,Yes,9.0,No
+CUST00751,Basic,149,49,21.9,13,1,Net Banking,Yes,8.0,No
+CUST00752,Premium,499,38,22.5,10,2,Credit Card,Yes,9.0,No
+CUST00753,Standard,299,5,61.8,15,2,UPI,Yes,3.0,No
+CUST00754,Basic,149,8,17.5,23,4,Credit Card,No,5.0,No
+CUST00755,Basic,149,34,46.5,16,2,UPI,Yes,8.0,Yes
+CUST00756,Standard,299,48,49.4,13,3,Wallet,YES,8.0,No
+CUST00757,Standard,299,52,37.8,17,2,Credit Card,YES,7.0,Yes
+CUST00758,Standard,299,56,71.8,16,2,Debit Card,No,6.0,No
+CUST00759,Premium,499,12,49.0,1,3,UPI,No,5.0,Yes
+CUST00760,Standard,299,38,73.2,20,3,UPI,No,7.0,No
+CUST00761,Basic,149,1,28.3,18,1,Debit Card,No,6.0,Yes
+CUST00762,Basic,149,31,28.6,15,1,UPI, no,8.0,No
+CUST00763,Basic,149,4,49.5,22,2,Net Banking,Yes,7.0,Yes
+CUST00764,Standard,299,49,35.3,23,2,UPI,Yes,5.0,No
+CUST00765,Basic,149,45,,21,3,UPI,Yes,8.0,No
+CUST00766,Standard,299,50,46.2,9,2,Debit Card,Yes,9.0,No
+CUST00767,Standard,299,5,21.2,9,4,Wallet,No,9.0,Yes
+CUST00768,Premium,499,30,8.7,23,2,Debit Card,No,8.0,Yes
+CUST00769,Basic,149,56,38.6,2,4,Credit Card,Yes,8.0,No
+CUST00770,Premium,499,24,38.4,14,0,Debit Card,Yes,4.0,Yes
+CUST00771,Basic,149,59,45.6,18,4,UPI,No,5.0,Yes
+CUST00772,Premium,499,3,61.8,3,2,Net Banking,Yes,6.0,Yes
+CUST00773,Basic,149,11,59.4,17,2,Credit Card,Yes,8.0,No
+CUST00774,Basic,149,45,29.6,22,4,Net Banking,No,5.0,Yes
+CUST00775,Standard,299,4,,5,3,Net Banking,Yes,6.0,Yes
+CUST00776,Basic,149,26,17.8,27,3,UPI,No,8.0,No
+CUST00777,Basic,149,27,26.7,8,0,UPI,No,,Yes
+CUST00778,Standard,299,46,33.4,19,5,Credit Card,Yes,7.0,No
+CUST00779,Standard,299,54,45.5,14,1,Credit Card,Yes,5.0,No
+CUST00780,Standard,299,43,25.6,15,1,Net Banking,No,6.0,No
+CUST00781,Standard,299,27,45.0,6,3,Debit Card,Yes,6.0,No
+CUST00782,Standard,299,42,46.5,24,1,Credit Card,Yes,6.0,No
+CUST00783,Basic,149,51,42.6,17,3,UPI,NO,6.0,No
+CUST00784,Basic,149,50,19.7,26,2,Net Banking,Yes,5.0,No
+CUST00785,Basic,149,6,48.4,6,1,UPI,Yes,7.0,No
+CUST00786,Premium,499,59,77.5,14,4,Debit Card,Yes,10.0,No
+CUST00787,Standard,299,15,44.4,16,2,Debit Card,Yes,8.0,Yes
+CUST00788,Basic,149,53,1.0,15,0,UPI,YES,3.0,Yes
+CUST00789,Standard,299,30,62.3,20,3,Credit Card,Yes,7.0,No
+CUST00790,Premium,499,42,27.4,14,3,Credit Card,Yes,5.0,Yes
+CUST00791,Basic,149,37,80.8,30,4,Debit Card,YES,5.0,No
+CUST00792,Standard,299,58,42.1,15,2,UPI,No,8.0,Yes
+CUST00793,Standard,299,37,9.7,0,4,Debit Card,No,7.0,No
+CUST00794,Standard,299,42,2.8,16,2,Debit Card,Yes,10.0,Yes
+CUST00795,Basic,149,60,67.7,24,4,Credit Card,Yes,6.0,No
+CUST00796,Premium,499,37,59.9,9,1,Credit Card,Yes,6.0,No
+CUST00797,Premium,499,35,80.1,8,2,Debit Card,YES,9.0,No
+CUST00798,Standard,299,23,40.2,9,3,UPI,No,7.0,Yes
+CUST00799,Standard,299,6,39.0,7,6,UPI,Yes,4.0,Yes
+CUST00800,Premium,499,4,33.1,12,2,Debit Card,Yes,5.0,No
+CUST00801,Standard,299,18,28.2,21,3,Debit Card,Yes,6.0,No
+CUST00802,Basic,149,60,32.9,26,3,Debit Card,NO,8.0,No
+CUST00803,Standard,299,9,43.9,0,2,Debit Card,No,9.0,No
+CUST00804,Standard,299,49,24.8,12,4,Credit Card,Yes,8.0,No
+CUST00805,Basic,149,29,10.0,17,1,Credit Card,Yes,8.0,Yes
+CUST00806,Standard,299,13,42.9,16,6,Debit Card,YES,9.0,Yes
+CUST00807,Premium,499,59,24.4,28,3,Wallet,Yes,8.0,No
+CUST00808,Premium,499,47,1.0,1,1,Debit Card,Yes,5.0,No
+CUST00809,Standard,299,52,,0,2,Wallet,No,6.0,No
+CUST00810,Basic,149,17,20.1,29,2,Debit Card,Yes,5.0,Yes
+CUST00811,Premium,499,45,51.9,20,0,Debit Card,No,9.0,No
+CUST00812,Premium,499,32,51.5,11,4,UPI,No,5.0,Yes
+CUST00813,Basic,149,48,45.1,16,2,Credit Card,Yes,5.0,No
+CUST00814,Premium,499,22,84.9,17,3,Credit Card,No,7.0,No
+CUST00815,Premium,499,4,37.5,11,0,Wallet,No,10.0,Yes
+CUST00816,Standard,299,5,34.9,16,2,UPI,Yes,8.0,No
+CUST00817,Standard,299,37,52.3,17,1,Credit Card,Yes,9.0,No
+CUST00818,Basic,149,41,39.0,29,3,Credit Card,Yes,4.0,No
+CUST00819,Basic,149,49,60.9,22,1,Wallet,No,8.0,No
+CUST00820,Basic,149,13,17.2,27,7,Net Banking,Yes,4.0,Yes
+CUST00821,Premium,499,34,17.5,6,2,Debit Card,YES,8.0,Yes
+CUST00822,Basic,149,45,53.8,13,0,Credit Card,YES,3.0,No
+CUST00823,Basic,149,22,19.0,17,3,Net Banking,Yes,6.0,Yes
+CUST00824,Basic,149,53,51.0,2,6,Debit Card,Yes,2.0,Yes
+CUST00825,Standard,299,59,46.7,23,2,Debit Card,Yes,5.0,No
+CUST00826,Premium,499,23,27.5,19,2,UPI,Yes,4.0,No
+CUST00827,Basic,149,51,46.6,12,1,Debit Card,Yes,8.0,No
+CUST00828,Basic,149,3,17.8,14,1,UPI,Yes,7.0,Yes
+CUST00829,Standard,299,42,22.0,24,4,Net Banking,No,6.0,Yes
+CUST00830,Standard,299,34,35.7,9,3,UPI,No,7.0,No
+CUST00831,Basic,149,32,41.4,24,2,Debit Card,No,5.0,No
+CUST00832,Standard,299,45,34.5,13,3,Debit Card,No,7.0,Yes
+CUST00833,Basic,149,51,47.8,20,2,Debit Card,Yes,6.0,No
+CUST00834,Basic,149,58,47.0,16,7,Debit Card,Yes,10.0,No
+CUST00835,Standard,299,49,67.5,30,2,Debit Card,Yes,10.0,No
+CUST00836,Basic,149,21,38.3,9,4,Debit Card,No,8.0,Yes
+CUST00837,Premium,499,46,61.5,11,3,Credit Card,No,7.0,No
+CUST00838,Basic,149,44,56.6,4,3,Credit Card,Yes,7.0,No
+CUST00839,Standard,299,21,81.3,7,0,Debit Card,Yes,9.0,No
+CUST00840,Standard,299,44,37.7,20,1,UPI,Yes,7.0,No
+CUST00841,Basic,149,11,32.4,26,1,UPI,Yes,,Yes
+CUST00842,Standard,299,39,62.6,21,1,Debit Card,Yes,5.0,No
+CUST00843,Basic,149,4,46.9,15,2,UPI,No,5.0,No
+CUST00844,Premium,499,51,63.1,9,2,UPI,Yes,6.0,No
+CUST00845,Basic,149,1,52.9,21,0,Debit Card,No,1.0,Yes
+CUST00846,Basic,149,28,2.1,8,1,Credit Card,Yes,6.0,Yes
+CUST00847,Basic,149,24,46.8,6,1,UPI,Yes,6.0,No
+CUST00848,Premium,499,35,45.6,13,2,Debit Card,No,8.0,No
+CUST00849,Standard,299,13,42.4,1,3,Credit Card,Yes,9.0,No
+CUST00850,Standard,299,47,37.6,5,3,Wallet,Yes,10.0,No
+CUST00851,Basic,149,34,11.3,28,3,Debit Card,No,8.0,Yes
+CUST00852,Standard,299,11,55.7,4,2,UPI,No,7.0,No
+CUST00853,Basic,149,36,46.7,7,3,Debit Card,Yes,5.0,No
+CUST00854,Premium,499,51,59.8,16,1,Credit Card,Yes,4.0,No
+CUST00855,Basic,149,17,12.3,16,1,Credit Card,Yes,8.0,No
+CUST00856,Basic,149,35,49.1,13,1,UPI,No,6.0,No
+CUST00857,Basic,149,60,35.8,1,2,Credit Card,No,7.0,Yes
+CUST00858,Standard,299,18,42.6,21,1,Credit Card,Yes,7.0,No
+CUST00859,Standard,299,40,,12,4,Wallet,Yes,7.0,No
+CUST00860,Basic,149,22,49.8,24,1,Debit Card,No,7.0,Yes
+CUST00861,Standard,299,57,37.1,10,3,Credit Card,Yes,7.0,No
+CUST00862,Standard,299,24,21.1,22,1,Debit Card,Yes,8.0,Yes
+CUST00863,Standard,299,58,41.6,24,3,UPI,Yes,4.0,No
+CUST00864,Basic,149,19,36.1,12,1,Debit Card,Yes,8.0,No
+CUST00865,Basic,149,37,38.5,21,5,Credit Card,No,4.0,Yes
+CUST00866,Standard,299,39,1.0,6,3,Debit Card,Yes,8.0,No
+CUST00867,Basic,149,21,52.3,17,0,Credit Card,Yes,7.0,No
+CUST00868,Basic,149,8,34.3,24,1,UPI,No,6.0,No
+CUST00869,Premium,499,28,,19,0,UPI,Yes,6.0,No
+CUST00870,Premium,499,5,56.6,30,3,Credit Card,Yes,7.0,No
+CUST00871,Basic,149,17,51.5,19,1,Debit Card,No,9.0,No
+CUST00872,Basic,149,37,34.1,12,5,Debit Card,No,,No
+CUST00873,Standard,299,36,,30,2,UPI,Yes,8.0,No
+CUST00874,Basic,149,54,43.2,26,4,Debit Card,Yes,4.0,No
+CUST00875,Basic,149,19,,4,1,Debit Card,Yes,8.0,Yes
+CUST00876,Basic,149,27,56.6,10,5,Wallet,Yes,2.0,No
+CUST00877,Standard,299,53,32.0,8,6,Credit Card,Yes,2.0,Yes
+CUST00878,Standard,299,34,61.5,20,3,Wallet,Yes,9.0,No
+CUST00879,Basic,149,11,30.3,19,1,Credit Card,Yes,4.0,Yes
+CUST00880,Basic,149,54,15.8,19,1,Debit Card,No,6.0,Yes
+CUST00881,Basic,149,45,19.6,4,1,Debit Card,Yes,9.0,No
+CUST00882,Standard,299,47,,11,0,Credit Card,Yes,8.0,No
+CUST00883,Basic,149,12,38.8,14,3,Credit Card,Yes,7.0,No
+CUST00884,Basic,149,54,45.9,2,2,Debit Card,Yes,6.0,No
+CUST00885,Standard,299,21,38.4,9,2,Wallet,No,7.0,Yes
+CUST00886,Basic,149,54,57.6,24,1,Debit Card,No,5.0,Yes
+CUST00887,Standard,299,11,35.3,4,2,UPI,NO,6.0,No
+CUST00888,Basic,149,39,4.1,25,3,UPI,No,7.0,Yes
+CUST00889,Basic,149,28,37.8,23,0,UPI, yes,7.0,No
+CUST00890,Basic,149,5,3.9,13,3,UPI,No,6.0,Yes
+CUST00891,Standard,299,17,44.9,10,3,Debit Card,Yes,2.0,Yes
+CUST00892,Premium,499,56,59.0,21,1,Credit Card,YES,,No
+CUST00893,Premium,499,20,22.2,9,1,Debit Card,No,8.0,No
+CUST00894,Basic,149,41,65.5,10,2,Credit Card,NO,6.0,No
+CUST00895,Standard,299,46,55.2,15,2,Credit Card,No,8.0,No
+CUST00896,Basic,149,58,61.7,0,5,Credit Card,No,6.0,No
+CUST00897,Basic,149,12,43.4,5,0,Wallet, no,7.0,No
+CUST00898,Premium,499,6,22.1,13,2,Wallet,Yes,3.0,Yes
+CUST00899,Basic,149,17,54.1,18,4,Credit Card, no,7.0,Yes
+CUST00900,Basic,149,51,,9,3,Credit Card,Yes,6.0,Yes
+CUST00901,Basic,149,19,42.1,14,2,Credit Card,No,7.0,Yes
+CUST00902,Basic,149,26,36.9,4,3,Debit Card,No,10.0,Yes
+CUST00903,Basic,149,48,60.2,22,2,Credit Card,Yes,6.0,No
+CUST00904,Standard,299,44,53.1,17,0,Wallet,NO,6.0,No
+CUST00905,Basic,149,44,38.5,17,0,Credit Card,Yes,6.0,No
+CUST00906,Premium,499,52,4.9,18,3,Credit Card,No,4.0,Yes
+CUST00907,Premium,499,32,28.6,16,1,Credit Card,Yes,7.0,No
+CUST00908,Basic,149,6,52.7,12,2,Wallet,Yes,8.0,Yes
+CUST00909,Basic,149,55,45.0,23,1,Wallet,YES,7.0,No
+CUST00910,Basic,149,58,12.9,16,2,UPI,Yes,8.0,No
+CUST00911,Standard,299,36,7.5,14,3,Debit Card,YES,8.0,No
+CUST00912,Basic,149,38,43.5,15,3,Credit Card,YES,7.0,No
+CUST00913,Standard,299,11,21.0,15,0,Credit Card,Yes,8.0,No
+CUST00914,Basic,149,33,22.7,14,3,Debit Card,YES,10.0,Yes
+CUST00915,Standard,299,24,52.1,18,1,UPI,Yes,5.0,No
+CUST00916,Basic,149,23,61.6,8,3,Debit Card,Yes,8.0,No
+CUST00917,Basic,149,15,26.5,9,3,Debit Card,No,7.0,No
+CUST00918,Premium,499,27,39.2,19,4,UPI,Yes,9.0,Yes
+CUST00919,Standard,299,11,38.7,14,0,Credit Card, yes,5.0,No
+CUST00920,Basic,149,57,37.0,22,3,UPI,Yes,7.0,No
+CUST00921,Premium,499,51,40.7,18,2,Debit Card,Yes,5.0,No
+CUST00922,Standard,299,50,53.6,11,6,Credit Card,No,3.0,Yes
+CUST00923,Premium,499,17,27.9,19,2,Debit Card,Yes,9.0,No
+CUST00924,Standard,299,51,12.5,23,2,Wallet,YES,6.0,No
+CUST00925,Basic,149,53,70.4,18,3,Debit Card,Yes,5.0,No
+CUST00926,Basic,149,14,59.6,20,1,Debit Card,No,5.0,No
+CUST00927,Basic,149,27,20.1,14,1,Credit Card,No,10.0,No
+CUST00928,Standard,299,18,42.4,22,3,UPI,Yes,9.0,Yes
+CUST00929,Standard,299,28,58.2,11,2,Net Banking,Yes,6.0,Yes
+CUST00930,Basic,149,51,53.5,17,2,Debit Card,Yes,8.0,No
+CUST00931,Basic,149,47,48.3,30,2,Credit Card,No,4.0,Yes
+CUST00932,Premium,499,47,36.9,19,0,Wallet,Yes,8.0,No
+CUST00933,Premium,499,4,71.1,12,3,UPI,Yes,6.0,No
+CUST00934,Standard,299,7,44.0,12,5,UPI,YES,7.0,No
+CUST00935,Basic,149,45,30.7,15,0,Debit Card,Yes,4.0,No
+CUST00936,Basic,149,35,55.7,21,3,Credit Card,Yes,5.0,No
+CUST00937,Basic,149,48,41.7,16,2,UPI,Yes,7.0,No
+CUST00938,Premium,499,9,46.3,10,1,UPI,Yes,7.0,No
+CUST00939,Basic,149,8,43.7,10,1,UPI,Yes,4.0,No
+CUST00940,Standard,299,52,48.9,16,2,Credit Card,Yes,5.0,No
+CUST00941,Basic,149,45,22.4,15,1,UPI,Yes,7.0,Yes
+CUST00942,Standard,299,17,13.9,18,4,Net Banking,No,7.0,Yes
+CUST00943,Standard,299,17,65.8,21,2,Wallet,No,8.0,No
+CUST00944,Premium,499,49,44.5,30,7,Credit Card,No,7.0,No
+CUST00945,Basic,149,33,53.9,5,1,UPI,No,4.0,No
+CUST00946,Basic,149,32,8.3,20,3,UPI,Yes,6.0,Yes
+CUST00947,Basic,149,8,59.2,16,3,Net Banking,Yes,8.0,No
+CUST00948,Premium,499,19,30.6,2,3,UPI,Yes,4.0,Yes
+CUST00949,Premium,499,38,25.5,24,0,Wallet,Yes,4.0,No
+CUST00950,Standard,299,3,38.9,18,1,Wallet,Yes,6.0,No
+CUST00951,Standard,299,59,22.4,21,3,Credit Card,Yes,7.0,No
+CUST00952,Standard,299,5,40.0,3,2,UPI,Yes,3.0,Yes
+CUST00953,Basic,149,13,37.5,13,2,UPI,No,6.0,Yes
+CUST00954,Premium,499,47,59.1,7,1,Credit Card,YES,8.0,No
+CUST00955,Basic,149,46,67.2,30,1,Credit Card,No,8.0,No
+CUST00956,Basic,149,31,66.7,23,4,Credit Card,Yes,4.0,No
+CUST00957,Standard,299,55,1.0,10,1,UPI,YES,7.0,Yes
+CUST00958,Basic,149,16,23.2,4,2,Debit Card,Yes,8.0,Yes
+CUST00959,Basic,149,50,1.0,16,4,Net Banking, yes,8.0,No
+CUST00960,Standard,299,32,18.5,23,4,UPI,Yes,6.0,No
+CUST00961,Basic,149,22,28.3,3,3,UPI,Yes,2.0,Yes
+CUST00962,Standard,299,29,47.4,8,3,Debit Card,Yes,7.0,No
+CUST00963,Basic,149,22,30.6,7,5,Debit Card,Yes,10.0,No
+CUST00964,Basic,149,43,31.1,21,1,Debit Card,Yes,8.0,No
+CUST00965,Basic,149,3,43.3,12,2,Credit Card,Yes,8.0,No
+CUST00966,Basic,149,54,9.2,13,3,Net Banking,No,7.0,No
+CUST00967,Standard,299,10,24.9,16,2,UPI,Yes,8.0,Yes
+CUST00968,Basic,149,42,30.9,9,2,Credit Card,No,7.0,Yes
+CUST00969,Standard,299,21,36.4,5,4,Net Banking,Yes,3.0,No
+CUST00970,Standard,299,16,41.4,25,2,Credit Card,Yes,8.0,No
+CUST00971,Standard,299,12,67.0,25,4,Debit Card,Yes,5.0,No
+CUST00972,Premium,499,2,56.4,16,2,UPI,Yes,7.0,No
+CUST00973,Standard,299,41,26.2,17,4,Credit Card,No,8.0,No
+CUST00974,Basic,149,24,35.3,24,4,UPI, no,5.0,Yes
+CUST00975,Basic,149,35,34.1,16,2,UPI,No,5.0,No
+CUST00976,Basic,149,56,30.7,12,2,UPI,No,7.0,No
+CUST00977,Standard,299,30,44.9,15,2,Credit Card,Yes,4.0,Yes
+CUST00978,Basic,149,57,6.5,25,2,Debit Card,No,6.0,No
+CUST00979,Standard,299,30,55.9,15,3,Credit Card,Yes,,No
+CUST00980,Standard,299,47,70.5,10,4,Wallet,No,10.0,No
+CUST00981,Basic,149,35,35.1,16,3,Credit Card,Yes,3.0,Yes
+CUST00982,Standard,299,19,34.8,20,3,Debit Card,Yes,6.0,No
+CUST00983,Basic,149,50,42.8,19,2,Net Banking,Yes,9.0,No
+CUST00984,Basic,149,8,58.3,19,3,UPI,Yes,6.0,No
+CUST00985,Standard,299,26,34.2,9,6,Net Banking,Yes,8.0,Yes
+CUST00986,Standard,299,49,56.8,20,3,Wallet,No,8.0,No
+CUST00987,Standard,299,40,48.8,15,4,Debit Card,Yes,5.0,Yes
+CUST00988,Basic,149,7,82.5,10,2,Debit Card,Yes,7.0,No
+CUST00989,Basic,149,30,34.1,20,4,Credit Card,Yes,7.0,No
+CUST00990,Premium,499,7,4.4,12,3,Credit Card,NO,8.0,Yes
+CUST00991,Standard,299,3,14.2,4,5,UPI,Yes,3.0,Yes
+CUST00992,Standard,299,1,40.2,8,4,Credit Card,No,,No
+CUST00993,Basic,149,36,58.5,14,3,UPI,No,8.0,Yes
+CUST00994,Standard,299,25,28.3,19,1,Credit Card,No,4.0,No
+CUST00995,Basic,149,37,35.8,9,2,Debit Card,Yes,6.0,No
+CUST00996,Basic,149,1,52.3,13,4,UPI,Yes,8.0,No
+CUST00997,Premium,499,15,22.6,6,1,Debit Card,No,4.0,Yes
+CUST00998,Basic,149,37,29.0,22,0,UPI, no,5.0,Yes
+CUST00999,Premium,499,13,19.0,27,3,Wallet,No,7.0,Yes
+CUST01000,Basic,149,40,61.2,26,2,UPI,Yes,6.0,Yes
+CUST01001,Basic,149,8,67.8,22,5,Debit Card,Yes,7.0,Yes
+CUST01002,Standard,299,5,11.6,21,2,Wallet,Yes,8.0,No
+CUST01003,Premium,499,60,37.4,0,2,Credit Card,No,7.0,No
+CUST01004,Standard,299,9,65.3,16,1,UPI,No,6.0,No
+CUST01005,Premium,499,1,47.2,12,1,Credit Card,Yes,8.0,Yes
+CUST01006,Standard,299,36,31.2,21,3,Credit Card,Yes,6.0,No
+CUST01007,Standard,299,35,12.2,0,3,Wallet,Yes,,Yes
+CUST01008,Premium,499,2,60.8,16,3,Debit Card, no,9.0,No
+CUST01009,Basic,149,40,46.5,13,2,Net Banking,Yes,2.0,Yes
+CUST01010,Standard,299,23,13.5,23,0,Debit Card,Yes,7.0,No
+CUST01011,Basic,149,9,61.4,26,3,Net Banking,Yes,6.0,No
+CUST01012,Premium,499,34,11.2,8,3,Wallet,Yes,5.0,Yes
+CUST01013,Premium,499,46,36.0,9,5,Debit Card,No,7.0,No
+CUST01014,Basic,149,14,35.2,17,2,UPI,No,7.0,Yes
+CUST01015,Standard,299,4,69.1,27,2,UPI,No,5.0,No
+CUST01016,Premium,499,30,35.3,15,0,Wallet,No,4.0,Yes
+CUST01017,Basic,149,31,35.2,6,4,Debit Card,Yes,4.0,Yes
+CUST01018,Standard,299,38,15.5,11,1,UPI,No,10.0,No
+CUST01019,Premium,499,11,28.5,16,4,Debit Card,No,10.0,Yes
+CUST01020,Basic,149,35,25.3,17,3,Credit Card,No,7.0,Yes
+CUST01021,Standard,299,8,26.2,10,2,Credit Card,Yes,4.0,Yes
+CUST01022,Basic,149,3,40.1,11,4,UPI,No,6.0,No
+CUST01023,Premium,499,14,1.0,8,3,Net Banking,No,2.0,Yes
+CUST01024,Premium,499,60,12.8,23,0,Debit Card,Yes,7.0,No
+CUST01025,Premium,499,13,38.0,9,2,UPI,Yes,5.0,No
+CUST01026,Standard,299,45,42.2,12,4,UPI,No,4.0,No
+CUST01027,Premium,499,32,35.8,12,4,Debit Card,No,8.0,No
+CUST01028,Premium,499,34,,4,3,Wallet,YES,6.0,No
+CUST01029,Basic,149,45,32.6,9,2,Debit Card,YES,8.0,No
+CUST01030,Premium,499,19,39.7,24,3,Credit Card,Yes,9.0,No
+CUST01031,Basic,149,59,47.8,7,1,Credit Card,Yes,6.0,Yes
+CUST01032,Standard,299,38,47.7,8,5,Net Banking,No,6.0,No
+CUST01033,Basic,149,16,27.6,6,0,Wallet,Yes,9.0,No
+CUST01034,Basic,149,2,56.5,14,3,Debit Card,Yes,5.0,No
+CUST01035,Basic,149,40,42.8,28,0,Credit Card,No,9.0,No
+CUST01036,Standard,299,17,62.2,14,5,Debit Card,Yes,2.0,No
+CUST01037,Basic,149,55,65.8,15,1,UPI, no,6.0,No
+CUST01038,Standard,299,34,14.0,9,1,UPI,Yes,7.0,No
+CUST01039,Basic,149,42,24.5,15,3,Wallet,No,4.0,Yes
+CUST01040,Basic,149,60,54.6,24,2,Net Banking,No,7.0,No
+CUST01041,Standard,299,16,10.0,16,1,Net Banking,Yes,,Yes
+CUST01042,Standard,299,38,65.6,30,2,UPI,No,5.0,No
+CUST01043,Basic,149,60,33.8,24,2,Debit Card,No,5.0,No
+CUST01044,Standard,299,2,50.4,14,1,UPI,NO,5.0,No
+CUST01045,Premium,499,2,,14,3,Debit Card,Yes,3.0,No
+CUST01046,Standard,299,26,14.9,26,4,Debit Card,Yes,10.0,No
+CUST01047,Basic,149,13,59.0,16,1,Credit Card,Yes,6.0,Yes
+CUST01048,Basic,149,56,89.5,25,1,UPI,Yes,4.0,No
+CUST01049,Premium,499,47,30.7,29,0,UPI,Yes,6.0,No
+CUST01050,Basic,149,31,34.2,14,3,UPI,Yes,7.0,No
+CUST01051,Premium,499,60,1.0,17,2,Credit Card,No,5.0,No
+CUST01052,Standard,299,34,64.3,22,3,UPI,Yes,6.0,No
+CUST01053,Premium,499,39,56.4,20,0,Credit Card,No,9.0,No
+CUST01054,Standard,299,3,8.8,20,0,UPI,No,4.0,Yes
+CUST01055,Premium,499,8,2.8,6,4,Debit Card,Yes,5.0,Yes
+CUST01056,Basic,149,23,4.9,9,1,Net Banking,Yes,2.0,Yes
+CUST01057,Standard,299,14,51.6,12,4,UPI,No,10.0,No
+CUST01058,Basic,149,56,53.4,24,6,UPI,Yes,8.0,No
+CUST01059,Standard,299,55,23.4,6,1,UPI,Yes,6.0,No
+CUST01060,Standard,299,27,49.0,26,2,UPI,No,5.0,Yes
+CUST01061,Premium,499,54,42.9,20,2,Credit Card,Yes,5.0,No
+CUST01062,Premium,499,29,33.4,23,5,UPI,No,6.0,Yes
+CUST01063,Standard,299,39,57.5,8,1,Debit Card,No,7.0,No
+CUST01064,Basic,149,53,18.3,16,1,Debit Card,Yes,4.0,Yes
+CUST01065,Basic,149,39,60.7,17,7,Debit Card,No,6.0,No
+CUST01066,Standard,299,1,26.9,17,3,Wallet,Yes,8.0,No
+CUST01067,Basic,149,17,72.1,17,0,Credit Card,No,10.0,No
+CUST01068,Basic,149,41,21.9,13,2,Debit Card, no,8.0,No
+CUST01069,Basic,149,30,,16,1,Wallet,Yes,5.0,Yes
+CUST01070,Basic,149,53,41.1,22,1,Net Banking,Yes,6.0,No
+CUST01071,Basic,149,13,40.9,7,3,Credit Card,Yes,7.0,Yes
+CUST01072,Basic,149,21,,26,3,Wallet,Yes,6.0,No
+CUST01073,Basic,149,19,16.9,22,5,Credit Card,No,8.0,Yes
+CUST01074,Basic,149,53,39.3,8,1,UPI,Yes,5.0,Yes
+CUST01075,Premium,499,19,42.5,18,4,UPI,Yes,10.0,No
+CUST01076,Basic,149,57,30.5,21,4,UPI,Yes,6.0,No
+CUST01077,Basic,149,25,47.3,6,5,UPI,Yes,5.0,No
+CUST01078,Standard,299,22,15.8,15,3,Credit Card,No,8.0,No
+CUST01079,Basic,149,31,34.1,14,2,Credit Card,Yes,5.0,Yes
+CUST01080,Premium,499,17,26.4,10,3,UPI,No,7.0,Yes
+CUST01081,Standard,299,55,34.2,16,2,Debit Card,No,9.0,No
+CUST01082,Basic,149,23,66.0,11,2,Wallet,Yes,4.0,No
+CUST01083,Basic,149,32,66.4,25,8,Debit Card,Yes,9.0,No
+CUST01084,Premium,499,10,62.9,11,1,Credit Card,Yes,4.0,Yes
+CUST01085,Premium,499,10,31.7,21,3,UPI,Yes,8.0,No
+CUST01086,Standard,299,36,56.3,3,1,Debit Card,Yes,5.0,No
+CUST01087,Standard,299,8,42.0,14,8,Credit Card,No,9.0,Yes
+CUST01088,Basic,149,54,40.8,15,3,Debit Card,No,5.0,No
+CUST01089,Premium,499,52,38.6,14,6,Wallet,Yes,6.0,Yes
+CUST01090,Basic,149,20,71.7,12,4,Debit Card,Yes,5.0,No
+CUST01091,Premium,499,32,64.6,10,1,Debit Card,Yes,2.0,No
+CUST01092,Standard,299,50,53.4,20,1,Debit Card,No,4.0,No
+CUST01093,Standard,299,14,36.9,22,2,Credit Card,Yes,3.0,Yes
+CUST01094,Standard,299,50,40.7,14,2,Credit Card,Yes,2.0,No
+CUST01095,Basic,149,28,49.6,7,1,Net Banking,Yes,7.0,No
+CUST01096,Basic,149,46,30.6,28,6,Wallet,No,10.0,No
+CUST01097,Basic,149,52,56.9,9,1,Credit Card,Yes,10.0,No
+CUST01098,Basic,149,53,23.4,5,3,UPI,Yes,4.0,Yes
+CUST01099,Standard,299,24,47.1,1,5,Wallet,Yes,6.0,Yes
+CUST01100,Basic,149,15,1.0,16,4,Credit Card,Yes,9.0,Yes
+CUST01101,Basic,149,22,,13,1,Credit Card,No,4.0,No
+CUST01102,Premium,499,30,77.4,22,4,Wallet,Yes,9.0,No
+CUST01103,Premium,499,4,58.7,19,1,UPI,Yes,9.0,No
+CUST01104,Premium,499,13,67.6,17,3,Credit Card,No,3.0,No
+CUST01105,Premium,499,59,28.0,13,1,Debit Card,Yes,2.0,No
+CUST01106,Basic,149,23,41.9,23,1,Credit Card,Yes,6.0,Yes
+CUST01107,Basic,149,8,63.1,28,3,Debit Card,No,8.0,No
+CUST01108,Standard,299,18,51.4,22,5,UPI,NO,3.0,Yes
+CUST01109,Standard,299,12,49.2,12,5,UPI,Yes,2.0,Yes
+CUST01110,Basic,149,55,69.4,20,1,UPI, no,7.0,No
+CUST01111,Premium,499,31,21.3,12,2,Debit Card,No,8.0,No
+CUST01112,Basic,149,14,36.7,7,1,Credit Card,Yes,5.0,Yes
+CUST01113,Basic,149,34,8.4,9,1,Credit Card, no,5.0,No
+CUST01114,Standard,299,18,20.3,12,1,Net Banking,Yes,8.0,No
+CUST01115,Standard,299,56,59.3,16,3,UPI,No,5.0,No
+CUST01116,Standard,299,34,23.5,29,1,Credit Card,No,5.0,No
+CUST01117,Basic,149,11,53.2,9,1,Debit Card,Yes,,No
+CUST01118,Premium,499,41,69.9,24,1,Net Banking,Yes,7.0,No
+CUST01119,Basic,149,12,36.8,13,5,UPI,Yes,6.0,Yes
+CUST01120,Basic,149,49,49.4,1,2,Debit Card,Yes,9.0,No
+CUST01121,Premium,499,15,53.4,11,4,Debit Card,Yes,8.0,Yes
+CUST01122,Premium,499,57,18.0,23,0,Credit Card,No,6.0,No
+CUST01123,Premium,499,31,28.9,17,3,Net Banking,Yes,4.0,Yes
+CUST01124,Premium,499,49,21.9,18,1,UPI,Yes,8.0,No
+CUST01125,Standard,299,58,30.3,24,4,UPI,No,9.0,No
+CUST01126,Standard,299,29,52.9,8,0,Net Banking,No,6.0,Yes
+CUST01127,Basic,149,26,29.3,8,0,Wallet,No,7.0,No
+CUST01128,Basic,149,18,39.4,0,4,Credit Card,Yes,8.0,Yes
+CUST01129,Basic,149,32,21.2,21,3,Credit Card,No,10.0,No
+CUST01130,Basic,149,22,62.1,19,4,Debit Card,No,8.0,No
+CUST01131,Standard,299,38,30.2,20,1,Credit Card,Yes,7.0,No
+CUST01132,Standard,299,17,,7,3,UPI,Yes,8.0,No
+CUST01133,Basic,149,23,41.1,4,4,Net Banking,NO,9.0,No
+CUST01134,Basic,149,24,14.7,6,1,UPI,Yes,7.0,Yes
+CUST01135,Standard,299,50,36.9,9,6,Debit Card,Yes,8.0,Yes
+CUST01136,Basic,149,8,,26,2,Credit Card,Yes,5.0,Yes
+CUST01137,Premium,499,41,50.6,22,2,Debit Card,Yes,9.0,No
+CUST01138,Standard,299,6,35.3,12,1,Net Banking,Yes,5.0,No
+CUST01139,Standard,299,5,,17,2,Debit Card,Yes,4.0,No
+CUST01140,Standard,299,44,33.4,10,3,Credit Card,Yes,6.0,Yes
+CUST01141,Premium,499,57,30.0,18,2,Debit Card,Yes,4.0,No
+CUST01142,Basic,149,29,22.5,7,1,Wallet,No,5.0,Yes
+CUST01143,Standard,299,28,55.1,20,4,UPI,No,7.0,Yes
+CUST01144,Standard,299,11,36.9,9,1,Wallet,Yes,,No
+CUST01145,Basic,149,57,34.3,21,4,UPI,YES,8.0,No
+CUST01146,Premium,499,1,36.4,12,2,UPI,Yes,8.0,No
+CUST01147,Standard,299,43,27.8,9,2,Credit Card,Yes,7.0,No
+CUST01148,Standard,299,19,34.4,26,1,Debit Card,No,5.0,No
+CUST01149,Premium,499,9,43.7,16,0,UPI,Yes,,No
+CUST01150,Premium,499,27,,13,5,Net Banking,Yes,6.0,Yes
+CUST01151,Standard,299,34,24.0,20,2,Debit Card,YES,7.0,No
+CUST01152,Premium,499,44,64.8,6,5,Credit Card,No,7.0,No
+CUST01153,Standard,299,4,33.5,23,3,UPI,YES,10.0,No
+CUST01154,Standard,299,36,30.1,14,1,Credit Card, yes,4.0,No
+CUST01155,Standard,299,18,15.8,19,0,UPI,No,6.0,Yes
+CUST01156,Standard,299,15,55.3,4,3,Debit Card,Yes,8.0,No
+CUST01157,Basic,149,51,21.0,12,4,Credit Card,Yes,7.0,No
+CUST01158,Premium,499,13,39.7,15,2,Debit Card,Yes,6.0,Yes
+CUST01159,Premium,499,19,9.3,22,1,UPI,Yes,3.0,Yes
+CUST01160,Basic,149,49,54.7,20,0,UPI,Yes,6.0,No
+CUST01161,Premium,499,6,61.2,12,1,Credit Card,No,7.0,Yes
+CUST01162,Basic,149,48,48.7,17,3,Net Banking,No,8.0,No
+CUST01163,Basic,149,56,12.4,24,7,Credit Card,Yes,6.0,No
+CUST01164,Standard,299,12,55.1,14,4,Credit Card,Yes,7.0,No
+CUST01165,Basic,149,51,25.1,13,2,UPI,Yes,4.0,No
+CUST01166,Premium,499,37,18.9,2,2,Credit Card,Yes,7.0,No
+CUST01167,Premium,499,17,33.1,13,3,UPI,Yes,7.0,No
+CUST01168,Standard,299,58,32.7,3,1,Wallet,Yes,7.0,No
+CUST01169,Basic,149,23,30.9,14,3,UPI,Yes,6.0,No
+CUST01170,Basic,149,26,62.9,22,2,UPI,Yes,7.0,Yes
+CUST01171,Standard,299,29,76.2,0,3,UPI,Yes,8.0,No
+CUST01172,Premium,499,33,15.4,24,1,Credit Card,Yes,7.0,No
+CUST01173,Standard,299,60,27.6,13,6,Debit Card,Yes,3.0,No
+CUST01174,Basic,149,27,42.6,15,2,Debit Card,Yes,7.0,Yes
+CUST01175,Standard,299,25,33.0,11,4,Wallet,No,6.0,No
+CUST01176,Standard,299,56,47.2,3,4,Credit Card,YES,5.0,No
+CUST01177,Standard,299,55,56.5,10,0,Debit Card,Yes,9.0,No
+CUST01178,Basic,149,10,53.5,30,2,Wallet,Yes,5.0,Yes
+CUST01179,Standard,299,47,51.0,7,0,UPI,Yes,5.0,No
+CUST01180,Standard,299,23,69.9,4,3,Wallet,No,2.0,Yes
+CUST01181,Premium,499,21,11.4,16,3,UPI, no,9.0,Yes
+CUST01182,Basic,149,21,66.6,14,4,Debit Card,Yes,8.0,No
+CUST01183,Standard,299,43,32.6,13,4,Net Banking,No,6.0,No
+CUST01184,Premium,499,13,54.1,15,2,Debit Card,Yes,8.0,No
+CUST01185,Basic,149,37,21.5,20,0,Credit Card,Yes,2.0,No
+CUST01186,Premium,499,33,23.6,11,8,UPI,Yes,7.0,Yes
+CUST01187,Standard,299,24,51.9,16,8,UPI,No,5.0,Yes
+CUST01188,Basic,149,44,5.3,22,4,Net Banking,Yes,10.0,No
+CUST01189,Basic,149,11,57.8,8,0,Wallet,No,7.0,No
+CUST01190,Standard,299,17,62.7,0,3,Net Banking,Yes,7.0,No
+CUST01191,Basic,149,4,43.2,20,1,Credit Card,Yes,5.0,Yes
+CUST01192,Standard,299,47,42.6,30,2,UPI,No,5.0,No
+CUST01193,Basic,149,25,25.0,15,3,UPI,No,8.0,Yes
+CUST01194,Standard,299,30,52.1,16,1,Wallet,No,5.0,No
+CUST01195,Basic,149,9,46.3,13,1,Debit Card,No,5.0,Yes
+CUST01196,Premium,499,21,23.4,26,0,Credit Card,Yes,9.0,No
+CUST01197,Premium,499,20,33.0,14,4,Net Banking,Yes,7.0,Yes
+CUST01198,Premium,499,19,37.1,14,2,Debit Card,Yes,4.0,Yes
+CUST01199,Standard,299,19,32.9,21,2,UPI,Yes,8.0,No
+CUST01200,Basic,149,12,15.5,12,1,Debit Card,No,6.0,No
+CUST01201,Standard,299,37,52.6,6,0,Debit Card,No,3.0,No
+CUST01202,Basic,149,42,35.6,21,3,UPI,No,6.0,No
+CUST01203,Basic,149,17,40.3,11,0,Debit Card,Yes,4.0,Yes
+CUST01204,Basic,149,37,29.6,8,4,UPI,No,7.0,Yes
+CUST01205,Standard,299,54,48.6,30,3,Credit Card,No,5.0,No
+CUST01206,Standard,299,48,43.6,14,2,Debit Card,Yes,7.0,No
+CUST01207,Standard,299,39,61.8,18,3,Debit Card,Yes,8.0,No
+CUST01208,Basic,149,28,48.7,15,3,UPI,NO,10.0,No
+CUST01209,Basic,149,41,36.4,9,0,Debit Card,Yes,10.0,No
+CUST01210,Premium,499,35,26.7,20,5,UPI,No,7.0,No
+CUST01211,Basic,149,47,,17,4,UPI,Yes,6.0,Yes
+CUST01212,Standard,299,48,34.9,10,4,UPI,Yes,5.0,No
+CUST01213,Basic,149,18,36.9,18,4,UPI,Yes,3.0,No
+CUST01214,Standard,299,14,36.9,11,3,Debit Card,Yes,2.0,Yes
+CUST01215,Standard,299,35,32.8,7,2,Debit Card,Yes,5.0,Yes
+CUST01216,Basic,149,44,37.2,7,4,UPI,Yes,10.0,No
+CUST01217,Basic,149,41,74.7,17,1,Credit Card,No,10.0,No
+CUST01218,Standard,299,60,21.1,12,5,Net Banking,NO,7.0,No
+CUST01219,Standard,299,7,25.3,26,6,Net Banking,Yes,7.0,Yes
+CUST01220,Basic,149,41,64.9,15,1,Debit Card,Yes,5.0,No
+CUST01221,Premium,499,13,33.3,10,3,UPI,YES,6.0,Yes
+CUST01222,Basic,149,18,31.9,16,0,Wallet,No,5.0,Yes
+CUST01223,Basic,149,37,58.6,6,1,Debit Card,Yes,5.0,No
+CUST01224,Premium,499,13,14.4,14,1,UPI,Yes,8.0,No
+CUST01225,Basic,149,36,54.8,17,4,Credit Card,Yes,5.0,No
+CUST01226,Standard,299,31,40.8,16,5,UPI,No,7.0,No
+CUST01227,Basic,149,2,48.4,24,1,Net Banking, yes,6.0,No
+CUST01228,Basic,149,16,48.0,30,0,UPI,No,9.0,No
+CUST01229,Premium,499,9,28.7,20,0,UPI,No,8.0,No
+CUST01230,Basic,149,9,58.9,23,5,Wallet,Yes,7.0,No
+CUST01231,Premium,499,38,30.1,30,3,UPI,Yes,4.0,Yes
+CUST01232,Basic,149,11,47.4,8,3,UPI,Yes,6.0,Yes
+CUST01233,Basic,149,54,62.3,16,0,UPI,Yes,6.0,No
+CUST01234,Basic,149,56,64.8,12,1,UPI,Yes,7.0,Yes
+CUST01235,Standard,299,22,35.2,21,7,Net Banking,Yes,8.0,Yes
+CUST01236,Basic,149,33,48.3,17,5,Wallet,No,7.0,Yes
+CUST01237,Premium,499,36,33.5,9,1,UPI,Yes,4.0,Yes
+CUST01238,Standard,299,45,85.1,15,2,UPI,Yes,8.0,No
+CUST01239,Premium,499,23,54.0,22,0,Credit Card,Yes,6.0,No
+CUST01240,Basic,149,45,41.5,6,5,Net Banking,Yes,5.0,Yes
+CUST01241,Premium,499,45,45.6,9,2,UPI,Yes,4.0,Yes
+CUST01242,Standard,299,34,47.3,8,2,UPI,Yes,6.0,No
+CUST01243,Standard,299,9,47.9,17,2,Credit Card,Yes,5.0,No
+CUST01244,Premium,499,24,35.7,24,3,Wallet,No,9.0,No
+CUST01245,Standard,299,8,32.9,1,2,Credit Card,Yes,6.0,Yes
+CUST01246,Standard,299,7,37.3,16,1,Debit Card,No,8.0,No
+CUST01247,Basic,149,36,19.5,9,2,UPI,Yes,3.0,No
+CUST01248,Basic,149,18,52.9,22,1,UPI,Yes,,No
+CUST01249,Premium,499,3,25.6,13,0,Debit Card,Yes,8.0,No
+CUST01250,Standard,299,28,20.9,16,7,UPI,No,4.0,No
+CUST01251,Standard,299,6,39.7,15,3,Debit Card,Yes,5.0,No
+CUST01252,Standard,299,44,37.7,23,3,Credit Card,Yes,5.0,Yes
+CUST01253,Basic,149,44,44.5,29,1,Credit Card,Yes,6.0,No
+CUST01254,Basic,149,21,29.8,7,2,Net Banking,YES,5.0,Yes
+CUST01255,Standard,299,28,32.9,8,2,Credit Card,Yes,6.0,Yes
+CUST01256,Basic,149,40,52.5,17,1,Credit Card,No,8.0,Yes
+CUST01257,Basic,149,54,,9,2,UPI,Yes,5.0,Yes
+CUST01258,Standard,299,54,50.6,22,2,Debit Card,No,7.0,No
+CUST01259,Basic,149,1,40.6,23,3,UPI,Yes,7.0,Yes
+CUST01260,Standard,299,36,43.0,11,4,Net Banking,Yes,1.0,Yes
+CUST01261,Basic,149,21,44.1,10,8,Net Banking,Yes,5.0,No
+CUST01262,Standard,299,60,28.2,13,3,Debit Card,Yes,8.0,No
+CUST01263,Basic,149,43,66.5,16,1,UPI,Yes,5.0,No
+CUST01264,Standard,299,35,64.0,17,4,UPI,NO,4.0,No
+CUST01265,Basic,149,13,,0,0,Debit Card,Yes,9.0,No
+CUST01266,Basic,149,57,32.3,8,3,Credit Card,No,7.0,No
+CUST01267,Basic,149,49,49.7,12,0,Debit Card,NO,,No
+CUST01268,Standard,299,54,57.6,9,1,Credit Card,Yes,6.0,No
+CUST01269,Standard,299,54,18.0,0,4,Wallet,No,9.0,No
+CUST01270,Basic,149,10,70.5,2,2,UPI,Yes,5.0,No
+CUST01271,Standard,299,53,,6,5,Credit Card,Yes,1.0,Yes
+CUST01272,Premium,499,44,52.7,14,2,Debit Card, yes,8.0,No
+CUST01273,Standard,299,47,66.2,12,4,Wallet,Yes,8.0,No
+CUST01274,Basic,149,53,38.0,11,1,Debit Card,No,8.0,No
+CUST01275,Standard,299,10,37.3,21,2,UPI,No,6.0,No
+CUST01276,Basic,149,46,52.0,21,4,Debit Card,Yes,9.0,No
+CUST01277,Basic,149,13,73.3,16,4,Net Banking,Yes,8.0,No
+CUST01278,Premium,499,37,34.9,16,5,UPI,Yes,8.0,No
+CUST01279,Basic,149,38,25.9,9,1,Credit Card,No,7.0,Yes
+CUST01280,Standard,299,24,32.4,10,3,Debit Card,Yes,4.0,Yes
+CUST01281,Standard,299,2,12.1,3,1,UPI,YES,7.0,No
+CUST01282,Standard,299,22,56.2,13,2,Wallet,No,7.0,No
+CUST01283,Standard,299,17,,21,4,Credit Card,Yes,10.0,Yes
+CUST01284,Basic,149,36,36.2,24,3,UPI,No,7.0,No
+CUST01285,Basic,149,14,56.4,13,0,Debit Card,Yes,4.0,Yes
+CUST01286,Standard,299,10,33.2,18,3,Net Banking,No,7.0,Yes
+CUST01287,Basic,149,35,53.7,0,5,UPI,Yes,9.0,No
+CUST01288,Basic,149,25,21.3,12,3,Debit Card,Yes,10.0,No
+CUST01289,Basic,149,3,57.3,12,5,Credit Card,NO,6.0,Yes
+CUST01290,Basic,149,47,46.2,25,3,Credit Card,No,6.0,Yes
+CUST01291,Basic,149,38,38.4,18,1,UPI,No,4.0,No
+CUST01292,Basic,149,17,42.4,18,1,Debit Card,Yes,5.0,No
+CUST01293,Standard,299,12,16.8,18,1,Debit Card,No,7.0,Yes
+CUST01294,Standard,299,54,41.9,15,1,Wallet, yes,3.0,No
+CUST01295,Premium,499,52,37.4,26,3,Debit Card,Yes,10.0,No
+CUST01296,Basic,149,24,17.3,0,4,UPI,Yes,6.0,Yes
+CUST01297,Basic,149,29,27.9,16,2,Credit Card,No,7.0,No
+CUST01298,Basic,149,43,37.7,23,3,Credit Card,No,7.0,No
+CUST01299,Standard,299,25,29.1,2,5,Debit Card,Yes,9.0,No
+CUST01300,Standard,299,36,1.0,21,1,UPI,Yes,7.0,No
+CUST01301,Basic,149,58,59.4,10,4,UPI,Yes,4.0,Yes
+CUST01302,Premium,499,60,37.4,16,1,Net Banking,Yes,7.0,No
+CUST01303,Basic,149,26,1.0,10,7,Debit Card,Yes,9.0,Yes
+CUST01304,Standard,299,38,78.4,22,4,Debit Card,NO,5.0,No
+CUST01305,Standard,299,1,62.3,13,0,Wallet,Yes,8.0,No
+CUST01306,Premium,499,20,33.7,21,2,Debit Card,No,7.0,No
+CUST01307,Standard,299,55,24.8,18,2,Debit Card,Yes,,No
+CUST01308,Premium,499,28,47.3,9,1,Credit Card,Yes,5.0,No
+CUST01309,Basic,149,16,43.6,19,1,UPI,Yes,6.0,No
+CUST01310,Premium,499,47,49.8,10,5,Net Banking,No,7.0,No
+CUST01311,Basic,149,17,24.9,15,1,Credit Card,Yes,6.0,No
+CUST01312,Premium,499,40,59.8,13,2,Debit Card,No,5.0,Yes
+CUST01313,Standard,299,28,31.5,21,3,UPI,Yes,4.0,No
+CUST01314,Premium,499,58,52.3,19,0,Wallet, yes,7.0,No
+CUST01315,Standard,299,12,25.7,15,0,Debit Card,Yes,7.0,Yes
+CUST01316,Standard,299,27,,10,5,Net Banking,No,6.0,No
+CUST01317,Standard,299,54,52.5,6,4,Debit Card,No,10.0,No
+CUST01318,Standard,299,53,91.9,16,3,Credit Card,Yes,,No
+CUST01319,Basic,149,42,54.9,11,2,Credit Card,YES,7.0,No
+CUST01320,Basic,149,59,29.9,2,5,Debit Card,Yes,3.0,No
+CUST01321,Basic,149,47,54.9,6,2,Debit Card,Yes,6.0,No
+CUST01322,Basic,149,30,56.2,26,1,Wallet, yes,7.0,No
+CUST01323,Premium,499,41,46.7,10,3,Credit Card,Yes,6.0,No
+CUST01324,Basic,149,34,51.3,23,3,Debit Card,Yes,3.0,No
+CUST01325,Premium,499,37,53.7,13,4,Credit Card,No,,Yes
+CUST01326,Basic,149,6,22.1,24,1,UPI,Yes,7.0,No
+CUST01327,Basic,149,7,20.8,23,2,Wallet,No,8.0,No
+CUST01328,Standard,299,32,25.7,9,1,Credit Card,Yes,4.0,Yes
+CUST01329,Standard,299,32,42.3,1,0,Debit Card,YES,9.0,No
+CUST01330,Standard,299,53,36.0,2,3,Credit Card,Yes,1.0,No
+CUST01331,Standard,299,25,22.4,9,0,Debit Card,Yes,4.0,No
+CUST01332,Standard,299,33,54.0,28,2,Credit Card,No,7.0,No
+CUST01333,Basic,149,55,45.1,12,2,UPI,Yes,7.0,No
+CUST01334,Premium,499,58,43.0,16,2,UPI,Yes,10.0,No
+CUST01335,Premium,499,7,35.4,24,1,UPI,Yes,7.0,No
+CUST01336,Standard,299,52,33.2,16,3,Credit Card,No,6.0,No
+CUST01337,Basic,149,57,24.9,16,0,Debit Card,YES,7.0,No
+CUST01338,Standard,299,12,56.8,19,2,UPI,Yes,2.0,Yes
+CUST01339,Basic,149,16,27.3,17,1,UPI,YES,4.0,Yes
+CUST01340,Basic,149,16,43.8,14,2,Credit Card,No,4.0,Yes
+CUST01341,Basic,149,43,69.9,10,6,Net Banking,Yes,8.0,Yes
+CUST01342,Standard,299,53,34.0,16,0,Debit Card,No,9.0,No
+CUST01343,Premium,499,36,57.3,23,0,Credit Card,Yes,10.0,No
+CUST01344,Standard,299,13,50.2,27,4,Credit Card,Yes,8.0,No
+CUST01345,Standard,299,7,45.6,17,1,Wallet,Yes,8.0,No
+CUST01346,Basic,149,36,47.7,20,0,Debit Card,Yes,7.0,No
+CUST01347,Basic,149,47,38.3,17,2,Wallet,No,6.0,No
+CUST01348,Basic,149,51,40.6,14,6,Debit Card,Yes,4.0,Yes
+CUST01349,Premium,499,9,30.1,19,2,Debit Card,Yes,4.0,No
+CUST01350,Basic,149,32,40.7,23,2,UPI,No,4.0,No
+CUST01351,Premium,499,11,29.5,9,2,Credit Card,Yes,8.0,Yes
+CUST01352,Standard,299,8,58.1,5,2,Debit Card,Yes,6.0,No
+CUST01353,Basic,149,33,9.4,11,3,Debit Card,No,5.0,Yes
+CUST01354,Standard,299,23,48.7,16,3,Net Banking,Yes,2.0,Yes
+CUST01355,Standard,299,25,46.1,21,1,UPI,Yes,5.0,No
+CUST01356,Premium,499,56,44.4,8,1,Debit Card,YES,6.0,No
+CUST01357,Premium,499,8,58.4,0,0,Debit Card,Yes,3.0,Yes
+CUST01358,Basic,149,45,34.8,11,3,UPI,Yes,10.0,No
+CUST01359,Basic,149,22,44.6,14,3,Credit Card,No,4.0,Yes
+CUST01360,Standard,299,59,9.1,7,2,Credit Card,Yes,9.0,No
+CUST01361,Premium,499,4,32.5,10,2,Debit Card,Yes,6.0,No
+CUST01362,Basic,149,40,55.4,21,2,UPI,No,5.0,No
+CUST01363,Standard,299,3,15.9,16,3,Debit Card,Yes,6.0,Yes
+CUST01364,Standard,299,29,42.9,17,2,UPI,No,7.0,No
+CUST01365,Standard,299,41,27.8,13,3,UPI,Yes,7.0,No
+CUST01366,Basic,149,29,38.0,10,3,Wallet,Yes,5.0,No
+CUST01367,Standard,299,34,28.9,12,2,UPI,Yes,,No
+CUST01368,Premium,499,34,17.6,18,2,Debit Card,Yes,6.0,No
+CUST01369,Basic,149,28,46.9,5,3,UPI,No,4.0,Yes
+CUST01370,Basic,149,13,,27,2,Wallet,No,6.0,No
+CUST01371,Premium,499,15,51.0,19,2,Debit Card,Yes,9.0,Yes
+CUST01372,Basic,149,60,54.3,11,3,Debit Card,No,7.0,No
+CUST01373,Premium,499,23,62.1,21,4,Credit Card,Yes,7.0,Yes
+CUST01374,Standard,299,44,42.4,24,5,Net Banking,No,6.0,No
+CUST01375,Basic,149,26,62.8,13,4,Credit Card,No,6.0,No
+CUST01376,Premium,499,4,22.4,13,1,Credit Card,Yes,7.0,Yes
+CUST01377,Basic,149,26,56.4,25,2,UPI,Yes,6.0,No
+CUST01378,Standard,299,40,48.3,30,1,Net Banking,No,7.0,No
+CUST01379,Basic,149,9,44.2,15,5,Debit Card,Yes,7.0,Yes
+CUST01380,Standard,299,55,48.0,7,4,UPI,No,4.0,No
+CUST01381,Basic,149,5,22.7,12,0,Net Banking,Yes,8.0,No
+CUST01382,Basic,149,56,18.5,22,3,Debit Card,Yes,5.0,No
+CUST01383,Premium,499,32,70.8,8,4,UPI,YES,5.0,No
+CUST01384,Basic,149,20,37.0,14,4,UPI,Yes,6.0,Yes
+CUST01385,Standard,299,50,36.7,17,1,Wallet,Yes,7.0,No
+CUST01386,Basic,149,11,20.2,9,2,UPI,Yes,8.0,Yes
+CUST01387,Standard,299,15,13.3,23,3,Wallet,Yes,2.0,Yes
+CUST01388,Basic,149,32,38.4,20,3,Credit Card,No,8.0,No
+CUST01389,Premium,499,28,33.9,29,2,Debit Card,Yes,7.0,No
+CUST01390,Standard,299,22,40.0,20,3,Credit Card,No,5.0,No
+CUST01391,Basic,149,41,41.6,8,5,Debit Card,Yes,6.0,No
+CUST01392,Basic,149,17,84.8,19,3,Net Banking,No,7.0,No
+CUST01393,Basic,149,59,33.9,22,5,Debit Card,No,1.0,Yes
+CUST01394,Standard,299,26,68.4,22,4,Credit Card,Yes,4.0,No
+CUST01395,Basic,149,44,69.6,10,0,Credit Card,No,9.0,No
+CUST01396,Premium,499,7,53.6,9,1,Debit Card,Yes,5.0,Yes
+CUST01397,Basic,149,42,35.8,7,4,Credit Card,Yes,6.0,No
+CUST01398,Basic,149,57,15.5,26,2,Debit Card,No,6.0,No
+CUST01399,Standard,299,26,48.6,19,0,Net Banking,Yes,8.0,No
+CUST01400,Standard,299,25,58.3,9,5,Debit Card,Yes,6.0,No
+CUST01401,Basic,149,10,71.5,16,2,UPI,Yes,6.0,Yes
+CUST01402,Basic,149,59,22.9,14,2,UPI,No,7.0,No
+CUST01403,Basic,149,45,,8,0,UPI,No,8.0,No
+CUST01404,Standard,299,19,23.0,15,1,Credit Card,Yes,9.0,No
+CUST01405,Standard,299,11,28.6,16,1,Wallet,No,6.0,No
+CUST01406,Standard,299,13,52.0,29,2,UPI,No,6.0,Yes
+CUST01407,Premium,499,53,27.8,10,3,Debit Card,No,6.0,No
+CUST01408,Premium,499,8,25.2,3,2,Credit Card,Yes,9.0,Yes
+CUST01409,Standard,299,40,54.3,8,5,Credit Card,No,8.0,No
+CUST01410,Premium,499,4,48.1,9,2,UPI,No,6.0,Yes
+CUST01411,Basic,149,47,46.3,12,2,UPI,Yes,3.0,No
+CUST01412,Basic,149,31,28.2,8,0,Debit Card,No,9.0,No
+CUST01413,Basic,149,28,63.3,21,2,Debit Card,Yes,9.0,No
+CUST01414,Basic,149,11,40.3,7,0,Net Banking,Yes,4.0,Yes
+CUST01415,Standard,299,43,82.8,15,2,Net Banking,No,6.0,No
+CUST01416,Premium,499,1,,29,2,UPI,No,8.0,No
+CUST01417,Basic,149,49,1.0,19,4,UPI,YES,7.0,Yes
+CUST01418,Basic,149,47,1.0,18,3,Net Banking,Yes,3.0,No
+CUST01419,Standard,299,52,,28,6,UPI,No,4.0,No
+CUST01420,Premium,499,38,63.4,24,5,Debit Card,No,8.0,No
+CUST01421,Basic,149,24,25.9,19,2,Credit Card,Yes,7.0,No
+CUST01422,Standard,299,54,77.8,13,0,UPI,Yes,8.0,No
+CUST01423,Basic,149,60,69.9,15,3,Credit Card,No,8.0,No
+CUST01424,Basic,149,57,43.8,15,4,Credit Card,Yes,7.0,No
+CUST01425,Premium,499,47,49.7,12,2,Net Banking,No,7.0,No
+CUST01426,Premium,499,31,56.1,16,2,UPI,Yes,5.0,Yes
+CUST01427,Basic,149,41,74.0,17,3,Net Banking,Yes,7.0,No
+CUST01428,Premium,499,46,52.3,6,2,Debit Card,YES,7.0,No
+CUST01429,Standard,299,50,43.4,26,3,Wallet,Yes,10.0,No
+CUST01430,Premium,499,26,52.1,18,3,Debit Card,No,5.0,Yes
+CUST01431,Standard,299,49,49.7,13,3,UPI,No,8.0,No
+CUST01432,Standard,299,50,56.6,17,3,Debit Card,No,6.0,Yes
+CUST01433,Standard,299,5,11.7,22,1,Credit Card,No,8.0,Yes
+CUST01434,Standard,299,20,45.7,5,3,Debit Card,Yes,6.0,Yes
+CUST01435,Basic,149,52,48.3,14,2,UPI,NO,9.0,No
+CUST01436,Basic,149,41,38.7,7,3,Credit Card,Yes,5.0,No
+CUST01437,Basic,149,11,54.1,30,1,UPI,Yes,7.0,Yes
+CUST01438,Standard,299,56,,16,2,Credit Card,Yes,,No
+CUST01439,Basic,149,54,42.5,7,3,Credit Card,No,5.0,Yes
+CUST01440,Standard,299,33,52.5,30,2,UPI,No,7.0,No
+CUST01441,Premium,499,50,,11,2,Wallet,NO,9.0,No
+CUST01442,Basic,149,38,42.9,14,3,Debit Card,Yes,6.0,No
+CUST01443,Standard,299,27,24.0,14,2,UPI,Yes,8.0,No
+CUST01444,Basic,149,34,51.1,9,3,Wallet,YES,5.0,Yes
+CUST01445,Premium,499,15,1.0,17,4,UPI,Yes,4.0,Yes
+CUST01446,Basic,149,32,1.0,0,2,UPI,Yes,8.0,No
+CUST01447,Standard,299,58,46.0,23,4,Credit Card,No,5.0,No
+CUST01448,Premium,499,21,1.0,7,2,Debit Card,No,3.0,Yes
+CUST01449,Premium,499,46,16.3,12,2,Debit Card,Yes,5.0,No
+CUST01450,Standard,299,5,33.2,20,0,Debit Card,Yes,9.0,No
+CUST01451,Standard,299,6,27.0,14,1,Net Banking,No,9.0,No
+CUST01452,Standard,299,38,37.3,14,3,Debit Card,No,4.0,Yes
+CUST01453,Premium,499,22,60.0,8,3,Credit Card,No,4.0,Yes
+CUST01454,Standard,299,18,44.3,30,4,Wallet,Yes,6.0,Yes
+CUST01455,Basic,149,14,24.9,19,5,UPI,Yes,9.0,Yes
+CUST01456,Premium,499,10,64.4,7,0,Wallet,No,6.0,No
+CUST01457,Standard,299,46,14.3,16,3,UPI,Yes,6.0,No
+CUST01458,Standard,299,13,44.0,7,3,Credit Card,No,5.0,Yes
+CUST01459,Basic,149,31,12.3,27,4,UPI,Yes,6.0,No
+CUST01460,Standard,299,30,44.5,16,1,UPI,YES,8.0,No
+CUST01461,Basic,149,3,34.3,8,4,Credit Card,No,7.0,Yes
+CUST01462,Standard,299,30,59.5,20,1,Debit Card,Yes,6.0,No
+CUST01463,Basic,149,6,53.0,13,2,Debit Card,No,8.0,No
+CUST01464,Standard,299,29,29.4,6,4,UPI,Yes,7.0,No
+CUST01465,Premium,499,8,26.0,18,4,Debit Card,No,8.0,Yes
+CUST01466,Basic,149,44,34.3,17,6,UPI,Yes,5.0,Yes
+CUST01467,Premium,499,45,73.8,23,4,Credit Card,Yes,7.0,No
+CUST01468,Basic,149,43,69.1,15,4,Debit Card,Yes,8.0,No
+CUST01469,Premium,499,44,,16,0,Credit Card,No,10.0,Yes
+CUST01470,Standard,299,33,54.4,16,3,Credit Card,No,4.0,No
+CUST01471,Standard,299,17,8.8,26,2,Debit Card, yes,6.0,Yes
+CUST01472,Standard,299,48,31.9,13,1,Debit Card,Yes,4.0,No
+CUST01473,Premium,499,11,23.3,18,2,Debit Card,No,5.0,Yes
+CUST01474,Basic,149,13,59.2,19,3,Wallet,No,7.0,Yes
+CUST01475,Basic,149,50,16.8,17,2,UPI,No,2.0,Yes
+CUST01476,Standard,299,11,47.7,13,2,UPI,No,7.0,No
+CUST01477,Premium,499,31,40.0,16,1,Wallet,Yes,8.0,No
+CUST01478,Standard,299,28,36.8,14,3,Wallet,Yes,6.0,No
+CUST01479,Standard,299,44,70.1,29,2,Net Banking,Yes,5.0,No
+CUST01480,Basic,149,6,71.7,12,4,Credit Card,No,6.0,No
+CUST01481,Premium,499,41,37.4,9,1,UPI,Yes,10.0,No
+CUST01482,Basic,149,16,33.8,15,2,Net Banking,Yes,5.0,Yes
+CUST01483,Standard,299,4,,14,1,Net Banking,No,5.0,Yes
+CUST01484,Basic,149,35,39.9,16,2,UPI,Yes,2.0,Yes
+CUST01485,Basic,149,60,75.2,12,2,Credit Card,No,9.0,No
+CUST01486,Basic,149,48,37.7,16,2,Wallet,No,4.0,Yes
+CUST01487,Basic,149,56,53.1,16,3,Debit Card,No,7.0,No
+CUST01488,Standard,299,59,14.8,21,2,Debit Card,Yes,10.0,No
+CUST01489,Basic,149,26,32.2,16,2,Debit Card, yes,7.0,No
+CUST01490,Basic,149,57,48.3,16,2,Debit Card,No,7.0,No
+CUST01491,Basic,149,12,41.9,19,5,Credit Card,Yes,6.0,Yes
+CUST01492,Basic,149,11,54.8,21,2,Debit Card,Yes,7.0,No
+CUST01493,Basic,149,37,29.2,8,1,Wallet,No,7.0,No
+CUST01494,Basic,149,25,8.5,6,1,Debit Card,Yes,8.0,No
+CUST01495,Standard,299,18,60.2,27,2,UPI,No,2.0,Yes
+CUST01496,Standard,299,19,23.1,20,5,Net Banking,No,7.0,No
+CUST01497,Standard,299,23,,13,4,UPI,Yes,7.0,No
+CUST01498,Standard,299,55,48.1,15,2,Debit Card,Yes,10.0,No
+CUST01499,Basic,149,38,10.1,12,4,UPI,Yes,6.0,Yes
+CUST01500,Premium,499,54,58.9,16,0,Credit Card,YES,7.0,No
+CUST01501,Standard,299,18,29.8,8,6,Credit Card,No,7.0,No
+CUST01502,Standard,299,26,41.0,21,4,UPI,Yes,7.0,No
+CUST01503,Basic,149,6,33.6,16,4,Wallet,Yes,4.0,Yes
+CUST01504,Basic,149,4,69.2,16,2,UPI,No,8.0,No
+CUST01505,Basic,149,44,64.2,9,1,Credit Card,Yes,5.0,Yes
+CUST01506,Basic,149,51,7.4,19,2,Debit Card,Yes,7.0,No
+CUST01507,Standard,299,29,80.7,9,1,Credit Card, no,5.0,No
+CUST01508,Standard,299,59,27.8,10,1,UPI,Yes,6.0,No
+CUST01509,Standard,299,34,77.8,16,1,Credit Card,No,6.0,No
+CUST01510,Standard,299,17,35.4,30,5,Net Banking,No,6.0,No
+CUST01511,Premium,499,43,33.9,16,2,Credit Card,No,6.0,No
+CUST01512,Standard,299,43,35.5,0,5,Credit Card,No,7.0,No
+CUST01513,Premium,499,53,32.8,11,5,Debit Card,Yes,6.0,Yes
+CUST01514,Basic,149,16,85.4,20,2,Credit Card,No,8.0,No
+CUST01515,Basic,149,2,38.6,7,5,UPI,No,5.0,Yes
+CUST01516,Basic,149,34,34.6,21,5,Wallet,Yes,7.0,Yes
+CUST01517,Standard,299,55,41.4,16,2,Credit Card,Yes,5.0,Yes
+CUST01518,Premium,499,8,22.6,22,3,Debit Card,No,10.0,No
+CUST01519,Basic,149,13,68.7,11,2,Wallet,Yes,7.0,No
+CUST01520,Premium,499,42,13.5,11,3,UPI, no,5.0,Yes
+CUST01521,Basic,149,8,28.9,19,5,Wallet,Yes,10.0,Yes
+CUST01522,Premium,499,30,56.9,15,2,Credit Card,Yes,8.0,No
+CUST01523,Basic,149,32,40.8,15,5,Credit Card,Yes,5.0,No
+CUST01524,Basic,149,36,49.9,26,5,Credit Card,YES,6.0,Yes
+CUST01525,Standard,299,47,67.6,19,3,Debit Card,Yes,4.0,No
+CUST01526,Basic,149,30,58.1,1,5,UPI,Yes,4.0,Yes
+CUST01527,Basic,149,1,42.5,21,2,Credit Card,Yes,9.0,Yes
+CUST01528,Basic,149,43,77.6,20,6,UPI,No,5.0,Yes
+CUST01529,Premium,499,39,28.7,23,4,Debit Card,No,4.0,No
+CUST01530,Standard,299,17,38.2,8,0,Net Banking,NO,8.0,Yes
+CUST01531,Basic,149,59,39.5,17,4,Credit Card,Yes,10.0,Yes
+CUST01532,Standard,299,20,38.2,16,2,Credit Card,Yes,9.0,No
+CUST01533,Standard,299,24,20.8,8,3,UPI,Yes,10.0,No
+CUST01534,Basic,149,50,11.5,22,2,Credit Card,Yes,10.0,No
+CUST01535,Basic,149,22,47.5,13,2,Debit Card,Yes,5.0,Yes
+CUST01536,Basic,149,29,28.6,23,2,Debit Card,YES,6.0,No
+CUST01537,Basic,149,22,74.3,10,3,Net Banking,Yes,3.0,No
+CUST01538,Standard,299,44,38.7,5,2,UPI,Yes,,Yes
+CUST01539,Basic,149,9,35.5,13,0,UPI,Yes,9.0,Yes
+CUST01540,Standard,299,37,59.7,17,6,Wallet,No,7.0,Yes
+CUST01541,Standard,299,10,47.2,11,2,Wallet,Yes,9.0,No
+CUST01542,Basic,149,36,36.8,0,0,UPI,No,5.0,No
+CUST01543,Standard,299,37,28.5,18,3,UPI,Yes,5.0,Yes
+CUST01544,Basic,149,28,100.0,18,1,UPI,Yes,8.0,Yes
+CUST01545,Premium,499,28,46.5,20,0,Debit Card,Yes,9.0,No
+CUST01546,Standard,299,42,59.5,12,2,Wallet,Yes,,Yes
+CUST01547,Premium,499,43,21.6,12,2,UPI,No,6.0,No
+CUST01548,Standard,299,21,29.6,25,2,Debit Card,Yes,7.0,No
+CUST01549,Basic,149,24,78.0,4,3,Credit Card,Yes,8.0,No
+CUST01550,Standard,299,42,65.1,13,3,Credit Card,Yes,,No
+CUST01551,Premium,499,60,48.2,16,1,Credit Card,Yes,,No
+CUST01552,Standard,299,40,33.1,19,3,Credit Card,No,4.0,Yes
+CUST01553,Premium,499,2,35.8,16,1,Debit Card,Yes,3.0,Yes
+CUST01554,Premium,499,55,27.8,9,3,Credit Card, yes,6.0,No
+CUST01555,Basic,149,8,19.2,23,3,UPI,Yes,6.0,No
+CUST01556,Basic,149,48,56.6,15,5,Credit Card,Yes,5.0,Yes
+CUST01557,Standard,299,27,49.7,3,1,Credit Card,Yes,,Yes
+CUST01558,Basic,149,22,53.2,16,5,Debit Card,Yes,4.0,Yes
+CUST01559,Premium,499,37,33.9,18,2,Net Banking,Yes,5.0,No
+CUST01560,Premium,499,27,44.6,29,1,Debit Card,No,9.0,No
+CUST01561,Basic,149,57,32.2,18,1,Debit Card,No,5.0,No
+CUST01562,Basic,149,29,26.9,5,3,UPI, yes,7.0,Yes
+CUST01563,Standard,299,3,70.0,5,5,Debit Card,Yes,6.0,No
+CUST01564,Basic,149,44,42.2,24,1,Debit Card,YES,7.0,No
+CUST01565,Premium,499,13,49.1,9,3,Credit Card,No,8.0,No
+CUST01566,Basic,149,45,55.0,4,4,UPI,Yes,7.0,No
+CUST01567,Standard,299,10,42.4,22,2,UPI,No,4.0,Yes
+CUST01568,Basic,149,36,44.3,12,1,UPI,YES,4.0,Yes
+CUST01569,Standard,299,9,20.4,22,4,Debit Card,Yes,7.0,Yes
+CUST01570,Standard,299,54,23.9,9,3,UPI,No,5.0,No
+CUST01571,Standard,299,56,22.9,25,3,Debit Card,Yes,8.0,No
+CUST01572,Basic,149,55,50.9,21,2,Credit Card,Yes,7.0,No
+CUST01573,Standard,299,27,41.3,10,0,Debit Card,Yes,3.0,Yes
+CUST01574,Premium,499,34,23.9,3,3,UPI,Yes,10.0,No
+CUST01575,Basic,149,51,50.4,30,4,Credit Card,No,6.0,Yes
+CUST01576,Basic,149,1,49.8,14,4,UPI,No,6.0,No
+CUST01577,Basic,149,32,27.5,10,3,Net Banking,Yes,7.0,Yes
+CUST01578,Standard,299,25,39.5,25,5,Debit Card,Yes,6.0,No
+CUST01579,Standard,299,29,49.8,22,4,Debit Card, yes,8.0,No
+CUST01580,Standard,299,7,24.5,23,0,Credit Card,No,4.0,Yes
+CUST01581,Basic,149,49,50.2,14,3,Debit Card,Yes,9.0,No
+CUST01582,Basic,149,3,45.4,28,1,Credit Card,Yes,8.0,No
+CUST01583,Standard,299,20,22.0,6,3,Wallet,Yes,5.0,No
+CUST01584,Standard,299,20,44.0,11,2,Debit Card,YES,7.0,No
+CUST01585,Premium,499,53,46.6,18,4,UPI,No,9.0,No
+CUST01586,Basic,149,30,28.7,23,1,Credit Card,NO,8.0,No
+CUST01587,Standard,299,35,30.1,20,8,Net Banking,Yes,7.0,Yes
+CUST01588,Basic,149,35,21.8,14,1,Net Banking, no,8.0,Yes
+CUST01589,Basic,149,49,31.9,12,2,UPI,Yes,8.0,No
+CUST01590,Standard,299,39,39.8,23,4,Wallet,Yes,5.0,Yes
+CUST01591,Standard,299,27,30.2,20,3,Credit Card,Yes,7.0,No
+CUST01592,Premium,499,26,13.3,9,5,Debit Card,Yes,8.0,Yes
+CUST01593,Basic,149,14,27.6,9,2,UPI,NO,7.0,No
+CUST01594,Basic,149,17,32.5,11,3,UPI,No,5.0,Yes
+CUST01595,Standard,299,18,54.7,10,2,Net Banking,Yes,7.0,No
+CUST01596,Standard,299,45,50.7,22,4,Credit Card,Yes,6.0,No
+CUST01597,Basic,149,52,55.1,18,4,Credit Card,Yes,8.0,No
+CUST01598,Basic,149,29,26.7,19,2,Debit Card,No,9.0,No
+CUST01599,Basic,149,20,42.5,16,1,Net Banking,No,8.0,No
+CUST01600,Premium,499,53,1.0,17,2,Wallet,YES,5.0,No
+CUST01601,Basic,149,27,47.7,4,1,UPI,No,7.0,No
+CUST01602,Basic,149,18,51.0,21,7,UPI,No,1.0,Yes
+CUST01603,Basic,149,4,33.7,11,1,UPI,Yes,,Yes
+CUST01604,Basic,149,1,45.3,15,3,UPI,Yes,8.0,No
+CUST01605,Basic,149,50,12.7,12,2,Credit Card,Yes,7.0,No
+CUST01606,Standard,299,1,25.6,16,1,UPI,Yes,7.0,No
+CUST01607,Basic,149,58,53.8,19,4,Debit Card,Yes,10.0,No
+CUST01608,Premium,499,26,49.2,8,5,UPI,Yes,3.0,Yes
+CUST01609,Basic,149,45,32.6,17,2,Credit Card,Yes,4.0,No
+CUST01610,Standard,299,20,54.6,12,4,UPI,No,7.0,No
+CUST01611,Premium,499,52,42.5,24,4,Net Banking,Yes,8.0,No
+CUST01612,Standard,299,23,30.9,7,3,UPI,Yes,8.0,Yes
+CUST01613,Standard,299,10,36.7,8,1,UPI,Yes,5.0,No
+CUST01614,Basic,149,59,31.8,12,3,UPI,Yes,5.0,No
+CUST01615,Basic,149,11,18.7,9,2,UPI,Yes,5.0,Yes
+CUST01616,Standard,299,41,62.6,13,2,Debit Card,Yes,7.0,No
+CUST01617,Premium,499,41,29.8,11,2,UPI,YES,5.0,Yes
+CUST01618,Standard,299,5,25.0,16,3,Debit Card,No,9.0,No
+CUST01619,Standard,299,58,,22,1,UPI,No,6.0,No
+CUST01620,Standard,299,1,1.0,15,1,UPI,No,5.0,Yes
+CUST01621,Standard,299,17,52.6,16,2,UPI,Yes,5.0,Yes
+CUST01622,Basic,149,22,54.3,8,4,UPI,No,3.0,Yes
+CUST01623,Standard,299,34,61.5,14,2,UPI,Yes,,No
+CUST01624,Premium,499,56,37.3,12,4,Net Banking,No,5.0,No
+CUST01625,Basic,149,45,,20,2,Debit Card,Yes,7.0,No
+CUST01626,Standard,299,41,30.9,10,1,Wallet,NO,6.0,No
+CUST01627,Basic,149,29,32.5,9,4,UPI,Yes,5.0,Yes
+CUST01628,Standard,299,4,60.2,17,3,Credit Card,No,4.0,No
+CUST01629,Basic,149,5,39.5,29,4,Net Banking,No,6.0,Yes
+CUST01630,Standard,299,11,46.8,14,1,UPI,Yes,2.0,No
+CUST01631,Standard,299,56,32.0,16,1,Wallet,No,6.0,Yes
+CUST01632,Basic,149,51,63.8,22,3,UPI,Yes,9.0,No
+CUST01633,Standard,299,21,5.7,19,1,Credit Card,No,6.0,No
+CUST01634,Standard,299,35,18.0,19,6,Debit Card,No,7.0,No
+CUST01635,Premium,499,12,46.8,14,4,UPI,No,7.0,No
+CUST01636,Basic,149,26,71.5,14,1,Net Banking,Yes,4.0,Yes
+CUST01637,Basic,149,51,,10,4,UPI,Yes,10.0,No
+CUST01638,Basic,149,19,24.8,18,0,Debit Card,No,6.0,No
+CUST01639,Premium,499,45,58.0,18,3,UPI,No,6.0,No
+CUST01640,Premium,499,60,45.8,20,2,UPI,Yes,5.0,No
+CUST01641,Standard,299,7,63.2,12,4,Credit Card,Yes,9.0,No
+CUST01642,Premium,499,47,16.8,21,2,Credit Card,Yes,4.0,No
+CUST01643,Standard,299,55,61.8,23,5,Debit Card,No,9.0,No
+CUST01644,Standard,299,7,12.1,7,0,Credit Card,No,6.0,Yes
+CUST01645,Basic,149,26,34.8,13,1,Credit Card,Yes,5.0,No
+CUST01646,Standard,299,40,47.4,23,2,Credit Card,Yes,5.0,Yes
+CUST01647,Basic,149,5,43.3,10,4,Net Banking,Yes,10.0,No
+CUST01648,Premium,499,21,59.1,19,1,Debit Card,Yes,3.0,No
+CUST01649,Standard,299,14,7.1,15,2,Debit Card,No,5.0,No
+CUST01650,Standard,299,4,42.5,17,3,Credit Card,Yes,4.0,No
+CUST01651,Basic,149,23,61.6,15,2,Debit Card,No,3.0,Yes
+CUST01652,Basic,149,42,41.1,20,3,UPI,No,9.0,No
+CUST01653,Basic,149,20,19.4,8,2,Credit Card,YES,6.0,Yes
+CUST01654,Basic,149,15,58.1,9,1,UPI,Yes,4.0,Yes
+CUST01655,Basic,149,50,28.3,25,2,UPI,No,8.0,Yes
+CUST01656,Premium,499,52,25.2,30,5,Debit Card,Yes,6.0,Yes
+CUST01657,Standard,299,45,22.9,15,1,UPI,No,5.0,No
+CUST01658,Basic,149,29,36.4,27,1,UPI,Yes,8.0,Yes
+CUST01659,Basic,149,8,43.3,10,3,Credit Card,No,6.0,Yes
+CUST01660,Basic,149,41,17.2,11,2,UPI,Yes,5.0,Yes
+CUST01661,Standard,299,48,20.9,25,2,Net Banking,Yes,8.0,No
+CUST01662,Standard,299,19,27.5,21,1,UPI,Yes,6.0,No
+CUST01663,Premium,499,48,22.8,26,4,Debit Card,No,8.0,No
+CUST01664,Standard,299,39,40.7,18,1,Wallet,NO,6.0,No
+CUST01665,Premium,499,46,46.5,8,0,Debit Card,Yes,9.0,No
+CUST01666,Premium,499,28,44.0,17,2,Debit Card,Yes,7.0,No
+CUST01667,Basic,149,46,44.1,23,3,Debit Card,Yes,9.0,No
+CUST01668,Premium,499,57,70.1,14,2,UPI,Yes,9.0,No
+CUST01669,Basic,149,27,47.6,13,1,Net Banking,No,9.0,No
+CUST01670,Premium,499,4,54.1,18,4,Debit Card,Yes,7.0,No
+CUST01671,Basic,149,58,32.5,11,2,Credit Card,No,7.0,No
+CUST01672,Premium,499,15,57.0,17,2,UPI,NO,6.0,No
+CUST01673,Premium,499,35,31.7,15,0,Wallet,Yes,5.0,Yes
+CUST01674,Premium,499,37,47.4,12,1,Credit Card,No,10.0,No
+CUST01675,Standard,299,1,15.3,22,4,Net Banking,Yes,5.0,Yes
+CUST01676,Basic,149,3,43.0,20,1,Debit Card,YES,8.0,Yes
+CUST01677,Basic,149,47,22.4,13,5,UPI, no,8.0,Yes
+CUST01678,Basic,149,24,56.8,15,1,UPI,YES,7.0,No
+CUST01679,Basic,149,27,,13,3,Debit Card,Yes,6.0,Yes
+CUST01680,Standard,299,40,31.6,11,3,UPI,No,6.0,Yes
+CUST01681,Basic,149,36,76.9,3,4,Wallet,Yes,5.0,Yes
+CUST01682,Premium,499,34,34.9,12,2,Debit Card,Yes,7.0,Yes
+CUST01683,Standard,299,29,,11,2,Debit Card,No,4.0,Yes
+CUST01684,Premium,499,24,26.0,16,2,Credit Card,YES,8.0,No
+CUST01685,Basic,149,24,21.2,18,2,Credit Card,No,6.0,Yes
+CUST01686,Premium,499,42,46.8,9,4,UPI,YES,5.0,No
+CUST01687,Premium,499,4,17.8,18,4,Credit Card,YES,4.0,Yes
+CUST01688,Standard,299,3,30.3,8,3,UPI,No,6.0,Yes
+CUST01689,Standard,299,34,,14,0,Debit Card,Yes,6.0,No
+CUST01690,Standard,299,57,42.5,11,5,Wallet,No,,No
+CUST01691,Basic,149,49,39.8,20,1,Credit Card,No,8.0,No
+CUST01692,Standard,299,23,42.3,16,1,Credit Card,No,7.0,Yes
+CUST01693,Basic,149,53,33.3,14,1,Credit Card,YES,7.0,No
+CUST01694,Basic,149,56,11.1,11,5,Net Banking,Yes,5.0,No
+CUST01695,Basic,149,52,32.9,13,2,Debit Card,No,5.0,Yes
+CUST01696,Basic,149,23,48.4,28,1,Credit Card,Yes,4.0,Yes
+CUST01697,Basic,149,45,37.5,11,0,Net Banking,No,6.0,No
+CUST01698,Basic,149,5,47.0,18,1,Net Banking, yes,8.0,No
+CUST01699,Premium,499,31,29.4,14,2,Net Banking,Yes,4.0,Yes
+CUST01700,Standard,299,53,,18,3,Credit Card,Yes,5.0,No
+CUST01701,Premium,499,41,1.0,21,1,Debit Card,No,6.0,Yes
+CUST01702,Basic,149,57,,13,0,UPI,Yes,8.0,No
+CUST01703,Basic,149,57,64.3,20,8,Debit Card,Yes,4.0,No
+CUST01704,Standard,299,60,67.0,30,5,Credit Card,No,10.0,No
+CUST01705,Basic,149,54,35.8,19,2,Credit Card,Yes,8.0,No
+CUST01706,Basic,149,6,16.1,26,2,Wallet,No,,Yes
+CUST01707,Standard,299,37,64.6,18,3,Credit Card,Yes,4.0,Yes
+CUST01708,Basic,149,57,39.1,8,0,UPI,No,7.0,No
+CUST01709,Standard,299,10,37.1,17,1,Debit Card,Yes,7.0,No
+CUST01710,Standard,299,40,23.9,13,3,UPI,No,5.0,Yes
+CUST01711,Basic,149,7,17.5,11,0,UPI,Yes,4.0,Yes
+CUST01712,Basic,149,39,50.1,14,4,Debit Card,YES,5.0,No
+CUST01713,Standard,299,38,52.1,14,2,Debit Card,Yes,7.0,No
+CUST01714,Standard,299,21,43.6,8,3,UPI,No,7.0,No
+CUST01715,Basic,149,20,26.2,30,2,Debit Card,Yes,10.0,No
+CUST01716,Premium,499,3,20.8,21,0,UPI,No,2.0,Yes
+CUST01717,Basic,149,51,14.2,17,3,UPI,Yes,5.0,No
+CUST01718,Standard,299,22,29.9,16,3,UPI,Yes,5.0,No
+CUST01719,Premium,499,47,21.9,23,3,Debit Card,Yes,7.0,No
+CUST01720,Basic,149,4,9.2,30,2,Credit Card,NO,8.0,Yes
+CUST01721,Basic,149,28,51.7,20,3,UPI,No,6.0,Yes
+CUST01722,Basic,149,12,16.3,16,3,Credit Card,No,10.0,No
+CUST01723,Basic,149,38,57.7,25,3,Wallet,NO,4.0,No
+CUST01724,Basic,149,51,47.1,16,4,Wallet,Yes,,No
+CUST01725,Standard,299,36,45.3,18,1,Credit Card,No,4.0,No
+CUST01726,Basic,149,47,70.0,22,0,Credit Card,Yes,6.0,No
+CUST01727,Standard,299,41,16.9,12,3,Debit Card,No,6.0,Yes
+CUST01728,Premium,499,5,55.7,0,4,Wallet,Yes,8.0,No
+CUST01729,Premium,499,13,,12,3,Debit Card,No,10.0,No
+CUST01730,Standard,299,23,86.3,20,2,Debit Card,Yes,9.0,No
+CUST01731,Basic,149,58,33.1,20,2,UPI,Yes,4.0,Yes
+CUST01732,Standard,299,50,30.2,24,2,Credit Card,YES,7.0,No
+CUST01733,Standard,299,30,47.7,12,2,Debit Card,Yes,8.0,No
+CUST01734,Basic,149,37,36.2,26,1,Debit Card,Yes,8.0,No
+CUST01735,Basic,149,25,26.3,16,1,UPI,No,10.0,No
+CUST01736,Premium,499,48,22.5,19,1,Credit Card,No,6.0,No
+CUST01737,Basic,149,27,66.2,21,2,UPI, yes,7.0,No
+CUST01738,Basic,149,51,19.1,5,3,Net Banking,Yes,10.0,No
+CUST01739,Basic,149,14,44.0,8,3,UPI,Yes,7.0,No
+CUST01740,Basic,149,57,59.0,8,2,UPI,No,5.0,No
+CUST01741,Premium,499,48,59.9,23,1,Credit Card,YES,5.0,No
+CUST01742,Standard,299,59,29.2,13,1,Debit Card,Yes,7.0,No
+CUST01743,Standard,299,47,36.3,29,3,Credit Card,Yes,,No
+CUST01744,Basic,149,54,32.8,15,3,UPI,Yes,9.0,Yes
+CUST01745,Basic,149,36,12.4,5,3,Debit Card, yes,5.0,Yes
+CUST01746,Standard,299,39,49.7,10,1,Debit Card,YES,7.0,No
+CUST01747,Basic,149,16,40.7,16,5,Credit Card,Yes,6.0,No
+CUST01748,Basic,149,56,65.9,19,5,Debit Card,Yes,6.0,Yes
+CUST01749,Standard,299,22,25.2,8,1,UPI,Yes,,No
+CUST01750,Basic,149,21,59.6,19,1,UPI,Yes,,No
+CUST01751,Standard,299,54,60.9,21,3,Credit Card,Yes,8.0,No
+CUST01752,Basic,149,21,40.8,11,2,UPI,Yes,8.0,Yes
+CUST01753,Basic,149,8,1.0,29,2,Debit Card,Yes,5.0,Yes
+CUST01754,Basic,149,49,30.8,11,5,UPI,No,9.0,Yes
+CUST01755,Premium,499,16,72.1,8,4,Net Banking,Yes,4.0,No
+CUST01756,Premium,499,59,45.3,4,1,Debit Card,No,4.0,No
+CUST01757,Premium,499,55,52.5,24,2,Credit Card,Yes,6.0,No
+CUST01758,Standard,299,31,38.4,15,3,UPI,Yes,5.0,No
+CUST01759,Basic,149,42,36.0,12,1,Wallet,Yes,8.0,No
+CUST01760,Standard,299,10,6.4,5,3,UPI,Yes,10.0,No
+CUST01761,Standard,299,32,54.3,12,1,Net Banking,YES,9.0,No
+CUST01762,Premium,499,59,,30,2,UPI,No,5.0,No
+CUST01763,Basic,149,34,22.9,0,1,UPI,No,,Yes
+CUST01764,Standard,299,9,36.8,11,3,UPI,Yes,8.0,No
+CUST01765,Basic,149,17,34.4,28,4,Debit Card,Yes,,Yes
+CUST01766,Basic,149,11,47.6,24,8,UPI,YES,5.0,Yes
+CUST01767,Standard,299,32,30.2,11,3,UPI,Yes,7.0,No
+CUST01768,Standard,299,10,56.8,16,2,UPI,No,5.0,No
+CUST01769,Basic,149,22,41.3,18,3,Debit Card, yes,7.0,Yes
+CUST01770,Basic,149,57,1.0,16,3,Credit Card,No,6.0,Yes
+CUST01771,Standard,299,17,48.0,27,2,UPI,Yes,6.0,No
+CUST01772,Standard,299,4,57.9,17,4,UPI,Yes,8.0,No
+CUST01773,Premium,499,48,19.3,23,3,Wallet,Yes,,No
+CUST01774,Premium,499,52,47.4,16,2,Debit Card,No,8.0,No
+CUST01775,Standard,299,47,72.9,1,2,Credit Card,Yes,8.0,No
+CUST01776,Basic,149,25,42.0,7,2,Credit Card,Yes,8.0,No
+CUST01777,Standard,299,59,60.5,8,3,UPI,Yes,6.0,No
+CUST01778,Basic,149,21,32.0,13,5,Credit Card,Yes,,No
+CUST01779,Basic,149,37,39.7,30,3,Wallet,Yes,6.0,No
+CUST01780,Premium,499,38,36.3,18,1,Debit Card, yes,7.0,No
+CUST01781,Basic,149,49,33.0,14,1,Net Banking,No,7.0,No
+CUST01782,Premium,499,1,37.3,24,5,UPI,No,7.0,No
+CUST01783,Standard,299,25,10.6,5,0,Net Banking,Yes,10.0,No
+CUST01784,Standard,299,51,34.0,12,2,Credit Card,No,5.0,No
+CUST01785,Standard,299,36,64.1,11,0,UPI,YES,6.0,No
+CUST01786,Premium,499,17,22.7,18,3,Credit Card,No,9.0,No
+CUST01787,Standard,299,41,20.8,21,0,Credit Card,Yes,7.0,No
+CUST01788,Standard,299,24,41.1,18,1,Debit Card,Yes,,No
+CUST01789,Basic,149,2,42.0,18,4,UPI,Yes,5.0,Yes
+CUST01790,Standard,299,40,46.8,12,6,Credit Card,No,5.0,Yes
+CUST01791,Basic,149,15,38.0,17,0,Wallet,Yes,4.0,No
+CUST01792,Standard,299,32,41.3,9,3,Credit Card,Yes,7.0,No
+CUST01793,Standard,299,39,33.7,20,5,Debit Card,Yes,5.0,No
+CUST01794,Standard,299,59,17.0,11,2,Credit Card,Yes,4.0,Yes
+CUST01795,Basic,149,6,38.7,7,4,UPI,No,8.0,Yes
+CUST01796,Basic,149,1,53.0,15,4,Credit Card,Yes,5.0,No
+CUST01797,Standard,299,47,49.3,2,4,Net Banking,No,4.0,Yes
+CUST01798,Basic,149,23,8.6,25,5,UPI,Yes,4.0,Yes
+CUST01799,Basic,149,58,44.5,21,3,Wallet,Yes,,No
+CUST01800,Basic,149,39,23.9,17,0,Debit Card,No,6.0,No
+CUST01801,Premium,499,57,65.1,4,3,Debit Card,No,6.0,No
+CUST01802,Standard,299,17,45.9,10,0,UPI,Yes,7.0,No
+CUST01803,Basic,149,34,56.1,15,0,Net Banking,YES,7.0,Yes
+CUST01804,Basic,149,59,40.4,13,4,Debit Card,No,5.0,No
+CUST01805,Basic,149,41,38.8,3,3,Net Banking,Yes,6.0,No
+CUST01806,Standard,299,29,66.9,6,2,Credit Card,No,8.0,Yes
+CUST01807,Standard,299,9,57.5,13,2,UPI,Yes,8.0,No
+CUST01808,Basic,149,13,42.1,6,1,Debit Card,No,5.0,No
+CUST01809,Basic,149,6,36.4,25,2,Credit Card,Yes,9.0,Yes
+CUST01810,Basic,149,6,9.3,18,2,Debit Card,Yes,10.0,No
+CUST01811,Standard,299,20,45.8,9,4,Net Banking,Yes,6.0,No
+CUST01812,Standard,299,52,,23,4,Wallet,No,6.0,No
+CUST01813,Basic,149,53,50.0,22,1,Debit Card,No,5.0,No
+CUST01814,Basic,149,3,,17,1,Net Banking, yes,5.0,No
+CUST01815,Basic,149,17,62.2,15,3,UPI,Yes,7.0,Yes
+CUST01816,Premium,499,49,46.1,13,3,UPI,Yes,10.0,No
+CUST01817,Basic,149,12,21.2,11,1,Credit Card,YES,8.0,Yes
+CUST01818,Standard,299,48,1.3,6,0,UPI,Yes,6.0,No
+CUST01819,Standard,299,47,25.2,26,3,Credit Card,Yes,6.0,No
+CUST01820,Basic,149,45,64.0,11,2,Debit Card,Yes,5.0,No
+CUST01821,Basic,149,55,72.8,15,1,UPI,Yes,9.0,No
+CUST01822,Basic,149,1,,9,3,Net Banking,No,6.0,Yes
+CUST01823,Standard,299,17,13.7,13,3,UPI,Yes,7.0,Yes
+CUST01824,Standard,299,3,28.3,30,0,Wallet,Yes,6.0,No
+CUST01825,Standard,299,26,,10,2,Net Banking,Yes,10.0,No
+CUST01826,Standard,299,15,29.4,25,2,Credit Card,Yes,5.0,Yes
+CUST01827,Basic,149,36,50.6,15,2,Debit Card,No,5.0,No
+CUST01828,Premium,499,32,43.0,20,1,UPI,No,6.0,No
+CUST01829,Standard,299,32,52.8,24,4,Wallet,Yes,7.0,No
+CUST01830,Basic,149,4,72.7,17,6,Wallet,Yes,9.0,No
+CUST01831,Premium,499,18,50.6,13,1,UPI,No,7.0,No
+CUST01832,Standard,299,49,42.6,14,3,UPI,Yes,8.0,No
+CUST01833,Standard,299,19,74.7,14,3,UPI,Yes,8.0,No
+CUST01834,Standard,299,43,46.3,28,2,Debit Card,No,3.0,No
+CUST01835,Premium,499,52,25.7,5,6,Debit Card,Yes,6.0,Yes
+CUST01836,Standard,299,35,52.4,3,2,UPI,Yes,6.0,Yes
+CUST01837,Basic,149,40,48.1,3,3,Net Banking,Yes,6.0,No
+CUST01838,Basic,149,14,34.5,9,2,Wallet,Yes,5.0,Yes
+CUST01839,Premium,499,58,30.7,20,3,Debit Card,Yes,8.0,No
+CUST01840,Basic,149,33,34.6,20,4,UPI,Yes,7.0,No
+CUST01841,Basic,149,14,30.4,11,1,Net Banking,No,7.0,Yes
+CUST01842,Basic,149,34,35.2,15,2,UPI,Yes,6.0,No
+CUST01843,Basic,149,55,,7,4,Debit Card,Yes,5.0,Yes
+CUST01844,Standard,299,4,47.0,8,3,UPI,YES,3.0,Yes
+CUST01845,Premium,499,24,45.6,19,0,UPI,No,7.0,No
+CUST01846,Basic,149,59,46.2,22,4,UPI,Yes,7.0,No
+CUST01847,Basic,149,29,38.9,12,3,UPI,No,8.0,Yes
+CUST01848,Basic,149,19,36.8,26,0,Net Banking,No,7.0,Yes
+CUST01849,Premium,499,6,66.0,22,2,Credit Card,No,4.0,Yes
+CUST01850,Standard,299,57,41.2,26,3,Debit Card,Yes,,No
+CUST01851,Basic,149,33,62.7,13,3,UPI,No,9.0,No
+CUST01852,Premium,499,49,22.1,26,3,Debit Card,Yes,7.0,Yes
+CUST01853,Premium,499,40,50.6,30,3,Wallet,Yes,8.0,No
+CUST01854,Premium,499,19,26.8,12,4,Debit Card,Yes,8.0,Yes
+CUST01855,Premium,499,53,30.0,14,4,Debit Card,No,5.0,No
+CUST01856,Basic,149,1,32.6,8,3,Net Banking,Yes,6.0,Yes
+CUST01857,Standard,299,5,31.5,7,3,Credit Card,No,8.0,Yes
+CUST01858,Standard,299,27,31.5,7,6,Net Banking,Yes,5.0,No
+CUST01859,Premium,499,16,61.9,9,1,UPI,Yes,6.0,Yes
+CUST01860,Standard,299,6,40.8,17,4,Credit Card,No,5.0,Yes
+CUST01861,Standard,299,40,44.1,10,1,Wallet,Yes,5.0,No
+CUST01862,Standard,299,13,31.8,17,2,Credit Card,No,6.0,No
+CUST01863,Basic,149,48,55.4,17,4,UPI,No,6.0,No
+CUST01864,Standard,299,35,46.4,12,1,Credit Card,YES,6.0,Yes
+CUST01865,Premium,499,19,34.4,15,1,Credit Card,Yes,7.0,No
+CUST01866,Premium,499,12,11.5,11,1,Net Banking,Yes,8.0,Yes
+CUST01867,Basic,149,16,43.9,13,1,UPI,Yes,8.0,No
+CUST01868,Basic,149,59,50.4,9,3,Credit Card,Yes,,No
+CUST01869,Basic,149,43,22.4,16,2,UPI,Yes,10.0,No
+CUST01870,Standard,299,10,34.7,11,6,UPI,No,8.0,No
+CUST01871,Premium,499,25,49.7,7,1,Net Banking,Yes,8.0,No
+CUST01872,Basic,149,20,11.7,19,1,Debit Card,No,6.0,No
+CUST01873,Standard,299,31,28.3,19,2,Net Banking,Yes,6.0,No
+CUST01874,Premium,499,4,46.8,23,2,UPI,Yes,7.0,No
+CUST01875,Standard,299,44,59.9,8,3,UPI,Yes,8.0,No
+CUST01876,Standard,299,23,79.3,12,0,Wallet,No,7.0,No
+CUST01877,Standard,299,2,75.3,17,3,Credit Card,Yes,5.0,Yes
+CUST01878,Standard,299,56,42.6,11,0,Credit Card,No,4.0,No
+CUST01879,Basic,149,22,31.3,19,1,Debit Card,Yes,3.0,Yes
+CUST01880,Standard,299,51,56.6,18,4,Credit Card,YES,7.0,No
+CUST01881,Standard,299,57,30.2,18,2,Debit Card,Yes,8.0,No
+CUST01882,Premium,499,37,26.3,25,1,UPI,Yes,2.0,No
+CUST01883,Standard,299,8,34.5,20,2,Debit Card,Yes,5.0,No
+CUST01884,Standard,299,7,32.2,16,3,Debit Card,No,5.0,Yes
+CUST01885,Basic,149,14,47.4,14,2,Debit Card,No,7.0,No
+CUST01886,Standard,299,56,29.2,14,2,Credit Card,No,5.0,No
+CUST01887,Basic,149,55,,8,4,Debit Card,No,4.0,No
+CUST01888,Basic,149,3,68.7,3,3,UPI,NO,5.0,Yes
+CUST01889,Standard,299,50,42.2,18,2,Credit Card,No,5.0,No
+CUST01890,Premium,499,16,67.3,24,2,Wallet,Yes,7.0,No
+CUST01891,Basic,149,55,61.6,13,0,Debit Card,Yes,6.0,Yes
+CUST01892,Basic,149,19,50.7,26,3,Wallet,Yes,7.0,No
+CUST01893,Premium,499,51,33.6,14,3,Credit Card,Yes,6.0,Yes
+CUST01894,Basic,149,18,58.7,1,1,UPI, no,,No
+CUST01895,Standard,299,52,35.5,21,4,UPI,Yes,6.0,No
+CUST01896,Standard,299,16,40.0,12,1,Net Banking,Yes,8.0,No
+CUST01897,Standard,299,8,45.9,22,1,UPI,Yes,,No
+CUST01898,Basic,149,60,39.9,6,2,Wallet,Yes,6.0,No
+CUST01899,Basic,149,33,27.0,18,1,UPI,Yes,8.0,Yes
+CUST01900,Standard,299,49,12.5,9,4,UPI, yes,5.0,No
+CUST01901,Standard,299,12,57.3,16,0,Net Banking, yes,9.0,No
+CUST01902,Basic,149,53,50.3,20,3,UPI,Yes,5.0,No
+CUST01903,Standard,299,11,9.0,19,4,UPI,Yes,4.0,Yes
+CUST01904,Basic,149,5,26.6,15,1,Debit Card,Yes,4.0,Yes
+CUST01905,Standard,299,27,43.2,5,3,Net Banking,Yes,7.0,Yes
+CUST01906,Basic,149,12,48.0,20,3,Debit Card,Yes,5.0,Yes
+CUST01907,Premium,499,17,12.7,22,3,UPI,Yes,7.0,No
+CUST01908,Basic,149,6,38.4,8,5,Credit Card,No,4.0,Yes
+CUST01909,Basic,149,33,49.7,9,0,Debit Card,Yes,7.0,No
+CUST01910,Basic,149,5,33.7,23,5,UPI,No,7.0,No
+CUST01911,Basic,149,57,,14,3,UPI,No,6.0,Yes
+CUST01912,Premium,499,28,31.2,9,1,Debit Card,No,8.0,No
+CUST01913,Premium,499,14,56.4,17,1,Credit Card,Yes,8.0,No
+CUST01914,Basic,149,5,25.6,11,3,Debit Card,Yes,7.0,Yes
+CUST01915,Basic,149,54,19.4,16,2,UPI,Yes,8.0,No
+CUST01916,Standard,299,56,40.5,12,1,Credit Card,YES,9.0,No
+CUST01917,Premium,499,59,14.2,13,3,UPI,No,5.0,No
+CUST01918,Standard,299,33,2.1,23,7,UPI,Yes,9.0,No
+CUST01919,Basic,149,50,59.5,0,2,Wallet,No,5.0,No
+CUST01920,Basic,149,48,22.3,19,3,Credit Card,No,8.0,No
+CUST01921,Standard,299,41,16.0,22,2,Credit Card,Yes,,No
+CUST01922,Basic,149,19,25.4,11,4,UPI,No,6.0,Yes
+CUST01923,Standard,299,22,24.6,22,2,UPI,Yes,6.0,No
+CUST01924,Basic,149,5,37.4,8,6,Credit Card,Yes,6.0,Yes
+CUST01925,Standard,299,59,20.3,10,6,Net Banking,YES,5.0,No
+CUST01926,Basic,149,2,49.0,10,5,Debit Card,No,5.0,No
+CUST01927,Standard,299,30,,22,3,Debit Card,Yes,7.0,No
+CUST01928,Standard,299,47,17.1,3,3,Debit Card, no,8.0,No
+CUST01929,Standard,299,39,28.9,26,2,Net Banking, yes,6.0,No
+CUST01930,Basic,149,4,30.6,13,3,Credit Card,Yes,4.0,Yes
+CUST01931,Standard,299,33,37.0,19,0,Credit Card,Yes,4.0,No
+CUST01932,Standard,299,13,59.5,19,1,Credit Card,Yes,6.0,No
+CUST01933,Standard,299,20,60.5,16,2,UPI,Yes,5.0,No
+CUST01934,Standard,299,54,85.0,11,1,Net Banking,Yes,9.0,No
+CUST01935,Standard,299,7,1.0,24,4,Debit Card,No,5.0,Yes
+CUST01936,Premium,499,15,23.4,11,3,Credit Card,Yes,8.0,No
+CUST01937,Basic,149,23,72.7,10,3,Credit Card,NO,5.0,No
+CUST01938,Premium,499,14,7.6,21,4,UPI,Yes,6.0,Yes
+CUST01939,Standard,299,23,72.2,16,2,Credit Card,Yes,7.0,No
+CUST01940,Basic,149,19,42.7,25,7,Net Banking,Yes,8.0,Yes
+CUST01941,Basic,149,54,43.3,15,2,Credit Card,Yes,7.0,Yes
+CUST01942,Basic,149,29,17.0,10,2,Credit Card,No,5.0,Yes
+CUST01943,Standard,299,56,31.9,17,1,Credit Card,No,7.0,No
+CUST01944,Standard,299,20,71.5,12,4,Net Banking, no,6.0,Yes
+CUST01945,Standard,299,29,39.1,11,2,UPI,No,4.0,Yes
+CUST01946,Standard,299,24,32.0,21,2,Wallet,No,,No
+CUST01947,Basic,149,18,47.3,28,1,Debit Card,Yes,9.0,No
+CUST01948,Basic,149,10,36.5,13,1,Credit Card,No,10.0,No
+CUST01949,Basic,149,41,46.2,8,4,UPI,Yes,7.0,No
+CUST01950,Basic,149,57,24.7,14,2,UPI,Yes,7.0,No
+CUST01951,Basic,149,8,38.6,19,3,UPI,No,1.0,Yes
+CUST01952,Basic,149,26,28.5,17,0,Debit Card, yes,10.0,No
+CUST01953,Standard,299,29,7.5,23,3,Credit Card,No,9.0,No
+CUST01954,Standard,299,10,48.7,20,0,Credit Card, yes,8.0,No
+CUST01955,Premium,499,17,17.8,7,2,UPI,NO,7.0,Yes
+CUST01956,Premium,499,2,37.0,12,2,UPI,Yes,2.0,Yes
+CUST01957,Standard,299,6,56.7,5,2,Net Banking,Yes,7.0,No
+CUST01958,Basic,149,58,13.0,23,2,Debit Card,Yes,7.0,No
+CUST01959,Standard,299,5,50.9,1,2,Net Banking, no,4.0,Yes
+CUST01960,Standard,299,28,34.6,6,2,Debit Card,YES,7.0,No
+CUST01961,Basic,149,41,,11,1,Credit Card,Yes,9.0,No
+CUST01962,Basic,149,5,76.4,19,1,Wallet, yes,7.0,No
+CUST01963,Premium,499,18,40.0,11,2,UPI,Yes,7.0,Yes
+CUST01964,Basic,149,26,29.8,12,1,UPI,No,7.0,No
+CUST01965,Standard,299,20,26.0,13,4,UPI,Yes,6.0,Yes
+CUST01966,Standard,299,41,55.9,16,2,Debit Card,Yes,8.0,No
+CUST01967,Basic,149,49,29.0,6,4,UPI,Yes,10.0,No
+CUST01968,Basic,149,27,53.6,8,2,Net Banking,Yes,7.0,No
+CUST01969,Basic,149,49,40.0,27,1,Debit Card,Yes,5.0,No
+CUST01970,Basic,149,12,60.1,18,2,UPI,No,4.0,Yes
+CUST01971,Basic,149,7,21.2,20,7,UPI,No,8.0,Yes
+CUST01972,Premium,499,59,23.7,15,1,Credit Card,Yes,8.0,No
+CUST01973,Basic,149,3,34.9,14,7,Debit Card,Yes,7.0,No
+CUST01974,Standard,299,10,36.4,18,1,Credit Card,No,6.0,Yes
+CUST01975,Basic,149,34,33.6,20,4,UPI,YES,7.0,No
+CUST01976,Premium,499,25,87.4,21,2,Net Banking,Yes,5.0,No
+CUST01977,Basic,149,35,77.1,14,2,UPI,Yes,5.0,No
+CUST01978,Basic,149,16,,22,3,Credit Card,Yes,5.0,No
+CUST01979,Premium,499,2,47.5,0,5,UPI,No,5.0,Yes
+CUST01980,Premium,499,60,35.7,21,5,Net Banking,No,8.0,No
+CUST01981,Basic,149,24,21.1,12,1,Debit Card,Yes,6.0,No
+CUST01982,Premium,499,10,36.7,19,3,Net Banking,No,5.0,No
+CUST01983,Standard,299,38,53.9,10,2,UPI,Yes,4.0,Yes
+CUST01984,Standard,299,22,63.5,6,4,Credit Card,Yes,8.0,No
+CUST01985,Basic,149,26,57.9,17,3,Credit Card,Yes,9.0,No
+CUST01986,Basic,149,43,12.8,4,0,UPI,No,4.0,Yes
+CUST01987,Standard,299,55,34.8,12,2,UPI,Yes,6.0,No
+CUST01988,Standard,299,39,13.6,9,3,Net Banking,Yes,5.0,No
+CUST01989,Basic,149,27,61.0,14,3,UPI,No,6.0,Yes
+CUST01990,Standard,299,29,32.6,21,5,Debit Card,No,8.0,No
+CUST01991,Standard,299,47,39.2,12,0,Credit Card,No,10.0,No
+CUST01992,Basic,149,38,48.6,17,6,UPI,YES,6.0,Yes
+CUST01993,Standard,299,20,89.8,20,2,Credit Card, no,8.0,Yes
+CUST01994,Basic,149,27,44.8,11,2,UPI,Yes,8.0,No
+CUST01995,Standard,299,41,35.7,11,3,Credit Card,No,6.0,Yes
+CUST01996,Standard,299,54,17.7,25,4,Credit Card,No,9.0,No
+CUST01997,Premium,499,20,66.3,14,0,Debit Card,No,6.0,Yes
+CUST01998,Basic,149,44,36.7,19,4,Debit Card,No,7.0,Yes
+CUST01999,Basic,149,19,69.8,19,2,UPI,Yes,5.0,No
+CUST02000,Basic,149,20,59.9,7,4,Credit Card,No,8.0,Yes
+CUST00052,Standard,299,37,56.1,21,3,Credit Card,Yes,6.0,Yes
+CUST01328,Standard,299,32,25.7,9,1,Credit Card,Yes,4.0,Yes
+CUST01489,Basic,149,26,32.2,16,2,Debit Card, yes,7.0,No
+CUST01433,Standard,299,5,11.7,22,1,Credit Card,No,8.0,Yes
+CUST00418,Basic,149,33,46.0,9,1,Wallet,No,7.0,No
+CUST00270,Basic,149,47,46.4,15,2,UPI,Yes,4.0,No
+CUST00192,Premium,499,20,1.0,20,2,Wallet,Yes,2.0,Yes
+CUST01890,Premium,499,16,67.3,24,2,Wallet,Yes,7.0,No
+CUST01344,Standard,299,13,50.2,27,4,Credit Card,Yes,8.0,No
+CUST01792,Standard,299,32,41.3,9,3,Credit Card,Yes,7.0,No
+CUST00437,Basic,149,41,39.4,7,1,UPI,No,3.0,No
+CUST00157,Standard,299,35,45.3,12,3,Credit Card,No,6.0,No
+CUST01857,Standard,299,5,31.5,7,3,Credit Card,No,8.0,Yes
+CUST01469,Premium,499,44,,16,0,Credit Card,No,10.0,Yes
+CUST00267,Standard,299,57,29.9,11,1,Debit Card,Yes,5.0,Yes
+CUST00661,Basic,149,2,31.8,19,3,Credit Card,YES,5.0,No
+CUST01739,Basic,149,14,44.0,8,3,UPI,Yes,7.0,No
+CUST00493,Basic,149,20,67.6,11,2,UPI,Yes,,No
+CUST01522,Premium,499,30,56.9,15,2,Credit Card,Yes,8.0,No
+CUST00034,Premium,499,6,50.5,27,2,Credit Card,No,7.0,No
+CUST01598,Basic,149,29,26.7,19,2,Debit Card,No,9.0,No
+CUST00612,Standard,299,47,45.5,23,7,UPI, no,6.0,Yes
+CUST01817,Basic,149,12,21.2,11,1,Credit Card,YES,8.0,Yes
+CUST01990,Standard,299,29,32.6,21,5,Debit Card,No,8.0,No
+CUST01764,Standard,299,9,36.8,11,3,UPI,Yes,8.0,No
+CUST01748,Basic,149,56,65.9,19,5,Debit Card,Yes,6.0,Yes
+CUST00150,Basic,149,56,64.9,0,2,Credit Card,Yes,8.0,No
+CUST00669,Basic,149,17,1.0,15,0,UPI,Yes,8.0,No
+CUST00611,Basic,149,45,51.6,19,1,UPI,Yes,9.0,No
+CUST01114,Standard,299,18,20.3,12,1,Net Banking,Yes,8.0,No
